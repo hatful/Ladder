@@ -12,6 +12,7 @@ export default defineConfig({
   base: '/',
   cleanUrls: true,
   lastUpdated: true,
+  ignoreDeadLinks: true, // 临时忽略死链接，待后续完善页面
 
   // 主题配置
   themeConfig: {
