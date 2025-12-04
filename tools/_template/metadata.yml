@@ -1,0 +1,105 @@
+# 工具元数据模板
+---
+# 基本信息
+id: tool-id  # 小写字母、数字、连字符
+name: Tool Name
+alias: []  # 别名列表
+version:
+  current: "1.0.0"
+  first: "1.0.0"
+
+# 分类
+category: proxy  # proxy/vpn/tunnel/obfuscator/framework
+subcategory: ""  # 子类别
+generation: 4  # 技术世代 1-6
+
+# 时间信息
+timeline:
+  created: "2020-01"  # YYYY-MM 格式
+  last_updated: "2024-12"
+  active_development: true  # 是否仍在活跃开发
+  mainstream_period: "2020-至今"  # 主流使用时期
+
+# 作者信息
+author:
+  original: ""  # 原作者
+  maintainers: []  # 当前维护者列表
+
+# 技术栈
+tech:
+  protocols: []  # 支持的协议
+  encryption:
+    deprecated: []  # 已废弃的加密算法
+    current: []  # 当前支持的加密算法
+    recommended: ""  # 推荐使用的加密算法
+  transport: []  # TCP/UDP/QUIC/WebSocket 等
+  ports:
+    default: 443  # 默认端口
+    recommended: [443]  # 推荐端口列表
+
+# 状态评估
+status:
+  availability: active  # active/maintained/deprecated/obsolete
+  china_usability: high  # high/medium/low/none
+  recommendation: ""  # 推荐说明
+  last_assessment: "2024-12"  # 最后评估时间
+
+# 评分 (1-5 星)
+ratings:
+  performance: 4  # 性能
+  security: 5  # 安全性
+  stability: 4  # 稳定性
+  stealth: 5  # 隐蔽性
+  ease_of_use: 3  # 易用性
+  documentation: 4  # 文档质量
+  community: 5  # 社区活跃度
+
+# 优缺点
+pros:
+  - 优点1
+  - 优点2
+
+cons:
+  - 缺点1
+  - 缺点2
+
+# 适用场景
+use_cases:
+  recommended:
+    - 推荐场景1
+  not_recommended:
+    - 不推荐场景1
+
+# 关联工具
+relationships:
+  predecessor: []  # 前身工具
+  successor: []  # 后继工具
+  alternatives: []  # 替代工具
+  compatible_with: []  # 兼容工具
+
+# 资源链接
+links:
+  official: ""  # 官网
+  github: ""  # GitHub
+  documentation: ""  # 文档
+
+# 平台支持
+platforms:
+  server: [Linux]
+  client: [Windows, macOS, Linux, Android, iOS]
+
+# 客户端推荐
+clients:
+  windows: []
+  macos: []
+  linux: []
+  android: []
+  ios: []
+
+# 测试数据引用
+benchmarks: benchmarks/results.json  # 可选
+
+# 标签（用于搜索和分类）
+tags:
+  - tag1
+  - tag2

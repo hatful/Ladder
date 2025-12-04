@@ -1,0 +1,157 @@
+# Shadowsocks 元数据
+---
+# 基本信息
+id: shadowsocks
+name: Shadowsocks
+alias: [SS, ss-libev, ss-rust, ss-python]
+version:
+  current: "3.3.5"  # ss-libev
+  first: "1.0.0"
+
+# 分类
+category: proxy
+subcategory: socks5-based
+generation: 3
+
+# 时间信息
+timeline:
+  created: "2012-04"
+  last_updated: "2023-08"
+  active_development: false  # 原版已停止，但有 ss-2022 新版本
+  mainstream_period: "2012-2017"
+
+# 作者信息
+author:
+  original: clowwindy
+  maintainers: [shadowsocks-libev团队, shadowsocks-rust团队]
+
+# 技术栈
+tech:
+  protocols: [SOCKS5]
+  encryption:
+    deprecated:
+      - RC4-MD5
+      - AES-256-CFB
+      - AES-128-CFB
+      - BF-CFB
+    current:
+      - AES-256-GCM
+      - AES-128-GCM
+      - ChaCha20-IETF-Poly1305
+      - XChaCha20-IETF-Poly1305
+    recommended: ChaCha20-IETF-Poly1305
+  transport:
+    - TCP
+    - UDP
+  ports:
+    default: 8388
+    recommended: [443, 8443, 9000]
+
+# 状态评估
+status:
+  availability: deprecated
+  china_usability: low
+  recommendation: "不推荐新用户使用。原版协议已被 GFW 识别，建议使用 Shadowsocks 2022 或升级到 Xray/Trojan"
+  last_assessment: "2024-12"
+
+# 评分 (1-5)
+ratings:
+  performance: 4
+  security: 3
+  stability: 3
+  stealth: 2
+  ease_of_use: 5
+  documentation: 5
+  community: 4
+
+# 优缺点
+pros:
+  - 配置极其简单
+  - 轻量级，资源占用低
+  - 跨平台支持好
+  - 文档完善，教程丰富
+  - 客户端生态成熟
+  - 开源社区活跃（历史上）
+
+cons:
+  - 原版协议已被 GFW 识别
+  - 流量特征明显
+  - 容易被机器学习识别
+  - 无前向保密
+  - 在中国大陆基本不可用（2024）
+  - 原作者已停止维护
+
+# 适用场景
+use_cases:
+  recommended:
+    - 学习代理原理
+    - 其他地区（非中国大陆）
+    - 内网穿透
+    - 临时测试
+  not_recommended:
+    - 中国大陆翻墙（强烈不推荐）
+    - 高安全性需求
+    - 长期稳定使用
+    - 企业用户
+
+# 关联工具
+relationships:
+  predecessor: []
+  successor: [shadowsocks-2022, shadowsocksR]
+  alternatives: [xray, trojan, v2ray]
+  compatible_with: [simple-obfs, v2ray-plugin, kcptun]
+
+# 资源链接
+links:
+  official: "https://shadowsocks.org/"
+  github: "https://github.com/shadowsocks"
+  documentation: "https://shadowsocks.org/doc/what-is-shadowsocks.html"
+
+# 平台支持
+platforms:
+  server:
+    - Linux
+    - FreeBSD
+    - macOS
+    - Windows
+  client:
+    - Windows
+    - macOS
+    - Linux
+    - Android
+    - iOS
+    - OpenWrt
+
+# 客户端推荐
+clients:
+  windows:
+    - Shadowsocks-Windows
+    - v2rayN
+    - Clash for Windows
+  macos:
+    - ShadowsocksX-NG
+    - ClashX
+  linux:
+    - ss-libev
+    - ss-rust
+    - Clash
+  android:
+    - Shadowsocks-Android
+    - SagerNet
+  ios:
+    - Shadowrocket
+    - Quantumult X
+    - Potatso
+
+# 测试数据引用
+benchmarks: benchmarks/results.json
+
+# 标签
+tags:
+  - proxy
+  - socks5
+  - deprecated
+  - historical
+  - simple
+  - lightweight
+  - chinese-origin

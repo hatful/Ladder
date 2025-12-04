@@ -1,0 +1,158 @@
+# 工具元数据结构
+---
+# 基本信息
+id: xray
+name: Xray
+alias: [Xray-core, Project X]
+version:
+  current: "1.8.7"
+  first: "1.0.0"
+
+# 分类
+category: framework
+subcategory: multi-protocol
+generation: 4
+
+# 时间信息
+timeline:
+  created: "2020-11"
+  last_updated: "2024-11"
+  active_development: true
+  mainstream_period: "2020-至今"
+
+# 作者信息
+author:
+  original: XTLS
+  maintainers: [XTLS团队, 社区贡献者]
+
+# 技术栈
+tech:
+  protocols: [VLESS, VMess, Trojan, Shadowsocks, SOCKS, HTTP]
+  encryption:
+    deprecated: []
+    current:
+      - AES-128-GCM
+      - AES-256-GCM
+      - ChaCha20-Poly1305
+      - none (VLESS)
+    recommended: none (依赖外层 TLS)
+  transport:
+    - TCP
+    - mKCP
+    - WebSocket
+    - HTTP/2
+    - QUIC
+    - gRPC
+  ports:
+    default: 443
+    recommended: [443, 8443]
+
+# 状态评估
+status:
+  availability: active
+  china_usability: high
+  recommendation: "2024 年最推荐的方案之一，特别是 VLESS+Reality 配置"
+  last_assessment: "2024-12"
+
+# 评分 (1-5)
+ratings:
+  performance: 5
+  security: 5
+  stability: 5
+  stealth: 5
+  ease_of_use: 3
+  documentation: 4
+  community: 5
+
+# 优缺点
+pros:
+  - XTLS 技术带来极致性能
+  - Reality 协议几乎不可检测
+  - 支持多种协议和传输方式
+  - 活跃的社区和开发
+  - 完全开源
+  - 配置灵活强大
+
+cons:
+  - 配置相对复杂
+  - 学习曲线陡峭
+  - 文档对新手不够友好
+  - 需要一定的技术背景
+
+# 适用场景
+use_cases:
+  recommended:
+    - 中国大陆翻墙（首选）
+    - 高性能需求场景
+    - 需要极致隐蔽性
+    - 技术用户
+    - 多协议需求
+  not_recommended:
+    - 完全不懂技术的用户（建议使用商业 VPN）
+
+# 关联工具
+relationships:
+  predecessor: [v2ray]
+  successor: []
+  alternatives: [trojan, hysteria, naiveproxy]
+  compatible_with: [nginx, caddy, cloudflare]
+
+# 资源链接
+links:
+  official: "https://xtls.github.io/"
+  github: "https://github.com/XTLS/Xray-core"
+  documentation: "https://xtls.github.io/config/"
+  telegram: "https://t.me/projectXray"
+
+# 平台支持
+platforms:
+  server:
+    - Linux
+    - FreeBSD
+    - macOS
+    - Windows
+  client:
+    - Windows
+    - macOS
+    - Linux
+    - Android
+    - iOS
+    - OpenWrt
+
+# 客户端推荐
+clients:
+  windows:
+    - v2rayN
+    - Qv2ray
+    - Clash Verge
+  macos:
+    - V2RayXS
+    - Qv2ray
+    - ClashX Pro
+  linux:
+    - Qv2ray
+    - v2rayA
+    - Clash
+  android:
+    - v2rayNG
+    - SagerNet
+    - Clash for Android
+  ios:
+    - Shadowrocket
+    - Quantumult X
+    - Stash
+
+# 测试数据引用
+benchmarks: benchmarks/results.json
+
+# 标签
+tags:
+  - proxy
+  - multi-protocol
+  - xtls
+  - reality
+  - vless
+  - active
+  - recommended
+  - high-performance
+  - stealth

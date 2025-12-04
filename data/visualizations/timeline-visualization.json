@@ -1,0 +1,298 @@
+{
+  "metadata": {
+    "title": "翻墙工具技术演进时间线",
+    "description": "从1998年GFW启动到2024年的关键事件和工具发布",
+    "chart_type": "timeline",
+    "version": "1.0.0"
+  },
+  "periods": [
+    {
+      "name": "第一代",
+      "name_en": "Generation 1",
+      "range": "1990s-2008",
+      "description": "HTTP/SOCKS代理",
+      "characteristics": "简单明文，易被封锁",
+      "color": "#95afc0"
+    },
+    {
+      "name": "第二代",
+      "name_en": "Generation 2",
+      "range": "2000-2012",
+      "description": "传统VPN",
+      "characteristics": "加密隧道，特征明显",
+      "color": "#fd79a8",
+      "status": "在中国已失效"
+    },
+    {
+      "name": "第三代",
+      "name_en": "Generation 3",
+      "range": "2011-2017",
+      "description": "混淆代理",
+      "characteristics": "流量混淆，轻量高效",
+      "color": "#ffeaa7",
+      "status": "已被识别，基本失效"
+    },
+    {
+      "name": "第四代",
+      "name_en": "Generation 4",
+      "range": "2017-至今",
+      "description": "现代混淆协议",
+      "characteristics": "深度伪装，难以识别",
+      "color": "#74b9ff",
+      "status": "主流方案"
+    },
+    {
+      "name": "第五代",
+      "name_en": "Generation 5",
+      "range": "2016-至今",
+      "description": "插件化混淆",
+      "characteristics": "可插拔传输层",
+      "color": "#a29bfe",
+      "status": "融入第四代工具"
+    },
+    {
+      "name": "第六代",
+      "name_en": "Generation 6",
+      "range": "2019-至今",
+      "description": "去中心化",
+      "characteristics": "匿名网络，去中心化",
+      "color": "#dfe6e9",
+      "status": "匿名性最高，速度慢"
+    }
+  ],
+  "events": [
+    {
+      "date": "1998",
+      "type": "milestone",
+      "category": "gfw",
+      "title": "GFW 启动",
+      "description": "中国防火长城项目开始运作",
+      "significance": 5,
+      "impact": "标志性事件",
+      "color": "#d63031"
+    },
+    {
+      "date": "2001",
+      "type": "release",
+      "category": "tool",
+      "title": "OpenVPN 诞生",
+      "description": "开源VPN解决方案发布",
+      "generation": 2,
+      "significance": 4,
+      "impact": "企业级VPN标准",
+      "color": "#fd79a8"
+    },
+    {
+      "date": "2006",
+      "type": "milestone",
+      "category": "gfw",
+      "title": "GFW DNS 污染",
+      "description": "GFW开始实施大规模DNS污染",
+      "significance": 4,
+      "impact": "封锁升级",
+      "color": "#d63031"
+    },
+    {
+      "date": "2012-04",
+      "type": "release",
+      "category": "tool",
+      "title": "Shadowsocks 发布",
+      "description": "clowwindy 发布 Shadowsocks",
+      "generation": 3,
+      "significance": 5,
+      "impact": "第三代工具开端，影响深远",
+      "color": "#95afc0"
+    },
+    {
+      "date": "2015-08",
+      "type": "milestone",
+      "category": "gfw",
+      "title": "Shadowsocks 作者被约谈",
+      "description": "clowwindy 删除 GitHub 仓库",
+      "significance": 4,
+      "impact": "社区接手",
+      "color": "#d63031"
+    },
+    {
+      "date": "2015-09",
+      "type": "release",
+      "category": "tool",
+      "title": "V2Ray 发布",
+      "description": "Project V 发布 V2Ray",
+      "generation": 4,
+      "significance": 5,
+      "impact": "第四代工具开端，多协议框架",
+      "color": "#a29bfe"
+    },
+    {
+      "date": "2015-12",
+      "type": "release",
+      "category": "tool",
+      "title": "ShadowsocksR 分叉",
+      "description": "breakwa11 创建 SSR 分支",
+      "generation": 3,
+      "significance": 3,
+      "impact": "争议性分支，后续淘汰",
+      "color": "#b2bec3"
+    },
+    {
+      "date": "2016",
+      "type": "release",
+      "category": "tool",
+      "title": "WireGuard 发布",
+      "description": "现代高性能VPN协议",
+      "generation": 4,
+      "significance": 4,
+      "impact": "VPN技术革新",
+      "color": "#45b7d1"
+    },
+    {
+      "date": "2018-03",
+      "type": "release",
+      "category": "tool",
+      "title": "Trojan 发布",
+      "description": "完美HTTPS伪装",
+      "generation": 4,
+      "significance": 5,
+      "impact": "隐蔽性标杆",
+      "color": "#f9ca24"
+    },
+    {
+      "date": "2019",
+      "type": "release",
+      "category": "tool",
+      "title": "NaiveProxy 发布",
+      "description": "基于Chromium网络栈",
+      "generation": 4,
+      "significance": 4,
+      "impact": "完美Chrome流量伪装",
+      "color": "#6c5ce7"
+    },
+    {
+      "date": "2020-11",
+      "type": "release",
+      "category": "tool",
+      "title": "Xray 分叉",
+      "description": "从V2Ray分叉，推出XTLS",
+      "generation": 4,
+      "significance": 5,
+      "impact": "性能和安全性提升",
+      "color": "#ff6b6b"
+    },
+    {
+      "date": "2021-03",
+      "type": "release",
+      "category": "tool",
+      "title": "Hysteria 发布",
+      "description": "基于QUIC的高性能代理",
+      "generation": 4,
+      "significance": 4,
+      "impact": "弱网环境优化",
+      "color": "#4ecdc4"
+    },
+    {
+      "date": "2022-09",
+      "type": "milestone",
+      "category": "gfw",
+      "title": "Shadowsocks 大规模被封",
+      "description": "GFW升级检测能力",
+      "significance": 4,
+      "impact": "第三代工具失效",
+      "color": "#d63031"
+    },
+    {
+      "date": "2023-02",
+      "type": "release",
+      "category": "protocol",
+      "title": "Xray Reality 协议",
+      "description": "革命性的无证书TLS窃取",
+      "generation": 4,
+      "significance": 5,
+      "impact": "隐蔽性突破",
+      "color": "#ff6b6b"
+    },
+    {
+      "date": "2023-07",
+      "type": "release",
+      "category": "tool",
+      "title": "Hysteria 2 发布",
+      "description": "完全重写的第二代",
+      "generation": 4,
+      "significance": 4,
+      "impact": "性能进一步提升",
+      "color": "#4ecdc4"
+    },
+    {
+      "date": "2023-11",
+      "type": "milestone",
+      "category": "community",
+      "title": "Clash 作者删库",
+      "description": "Clash 原版停止维护",
+      "significance": 3,
+      "impact": "社区分叉继续",
+      "color": "#636e72"
+    },
+    {
+      "date": "2024",
+      "type": "status",
+      "category": "current",
+      "title": "当前状态",
+      "description": "Xray Reality、Trojan、Hysteria 2为主流方案",
+      "significance": 5,
+      "impact": "第四代工具成熟",
+      "color": "#00b894"
+    }
+  ],
+  "tool_releases": [
+    {
+      "date": "2001",
+      "tool": "OpenVPN",
+      "generation": 2
+    },
+    {
+      "date": "2012",
+      "tool": "Shadowsocks",
+      "generation": 3
+    },
+    {
+      "date": "2015",
+      "tool": "V2Ray",
+      "generation": 4
+    },
+    {
+      "date": "2015",
+      "tool": "ShadowsocksR",
+      "generation": 3
+    },
+    {
+      "date": "2016",
+      "tool": "WireGuard",
+      "generation": 4
+    },
+    {
+      "date": "2018",
+      "tool": "Trojan",
+      "generation": 4
+    },
+    {
+      "date": "2019",
+      "tool": "NaiveProxy",
+      "generation": 4
+    },
+    {
+      "date": "2020",
+      "tool": "Xray",
+      "generation": 4
+    },
+    {
+      "date": "2021",
+      "tool": "Hysteria",
+      "generation": 4
+    },
+    {
+      "date": "2023",
+      "tool": "Hysteria 2",
+      "generation": 4
+    }
+  ]
+}

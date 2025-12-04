@@ -1,0 +1,107 @@
+# Outline 元数据
+---
+id: outline
+name: Outline
+alias: [Outline VPN, Jigsaw Outline]
+version:
+  current: "1.11.0"
+  first: "1.0.0"
+
+category: proxy
+subcategory: shadowsocks-based
+generation: 4
+
+timeline:
+  created: "2018-01"
+  last_updated: "2024-10"
+  active_development: true
+  mainstream_period: "2018-至今"
+
+author:
+  original: Jigsaw (Google)
+  maintainers: [Jigsaw团队]
+
+tech:
+  protocols: [Shadowsocks]
+  encryption:
+    deprecated: []
+    current:
+      - AES-256-GCM
+      - ChaCha20-IETF-Poly1305
+    recommended: ChaCha20-IETF-Poly1305
+  transport: [TCP, UDP]
+  ports:
+    default: "动态分配"
+    recommended: []
+
+status:
+  availability: active
+  china_usability: low
+  recommendation: "适合非技术用户，但基于Shadowsocks，在中国可用性有限"
+  last_assessment: "2024-12"
+
+ratings:
+  performance: 4
+  security: 4
+  stability: 4
+  stealth: 2
+  ease_of_use: 5
+  documentation: 5
+  community: 3
+
+pros:
+  - 极简的部署流程（一键安装）
+  - 图形化管理界面
+  - 自动密钥管理
+  - 适合非技术用户
+  - Google背书
+  - 免费开源
+
+cons:
+  - 基于Shadowsocks，容易被识别
+  - 在中国大陆可用性下降
+  - 功能相对简单
+  - 自定义选项少
+
+use_cases:
+  recommended:
+    - 非技术用户
+    - 快速部署
+    - 小团队使用
+    - 学习VPN部署
+  not_recommended:
+    - 中国大陆长期使用
+    - 高级用户
+    - 需要高度定制
+
+relationships:
+  predecessor: []
+  successor: []
+  alternatives: [shadowsocks, v2ray, xray]
+  compatible_with: []
+
+links:
+  official: "https://getoutline.org/"
+  github: "https://github.com/Jigsaw-Code/outline-server"
+  documentation: "https://getoutline.org/get-started/"
+
+platforms:
+  server: [Linux, Docker]
+  client: [Windows, macOS, Linux, Android, iOS, ChromeOS]
+
+clients:
+  windows: [Outline Client]
+  macos: [Outline Client]
+  linux: [Outline Client]
+  android: [Outline]
+  ios: [Outline]
+
+benchmarks: ""
+
+tags:
+  - shadowsocks
+  - easy-to-use
+  - google
+  - non-profit
+  - graphical
+  - beginner-friendly

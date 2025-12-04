@@ -1,0 +1,365 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "GFW Tools Knowledge Base - Metadata Schema",
+  "description": "工具和协议元数据的标准格式定义",
+
+  "definitions": {
+    "tool": {
+      "type": "object",
+      "required": ["id", "name", "category", "generation", "timeline", "status", "ratings"],
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[a-z0-9-]+$",
+          "description": "唯一标识符（小写字母、数字、连字符）"
+        },
+        "name": {
+          "type": "string",
+          "description": "工具名称"
+        },
+        "alias": {
+          "type": "array",
+          "items": {"type": "string"},
+          "description": "别名列表"
+        },
+        "version": {
+          "type": "object",
+          "properties": {
+            "current": {"type": "string"},
+            "first": {"type": "string"}
+          }
+        },
+        "category": {
+          "type": "string",
+          "enum": ["proxy", "vpn", "tunnel", "obfuscator", "framework"],
+          "description": "工具类别"
+        },
+        "subcategory": {
+          "type": "string",
+          "description": "子类别"
+        },
+        "generation": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 6,
+          "description": "技术世代（1-6）"
+        },
+        "timeline": {
+          "type": "object",
+          "required": ["created"],
+          "properties": {
+            "created": {
+              "type": "string",
+              "pattern": "^\\d{4}(-\\d{2})?$",
+              "description": "创建时间（YYYY 或 YYYY-MM）"
+            },
+            "last_updated": {
+              "type": "string",
+              "pattern": "^\\d{4}-\\d{2}$"
+            },
+            "active_development": {"type": "boolean"},
+            "mainstream_period": {
+              "type": "string",
+              "pattern": "^\\d{4}-\\d{4}$",
+              "description": "主流使用时期"
+            }
+          }
+        },
+        "author": {
+          "type": "object",
+          "properties": {
+            "original": {"type": "string"},
+            "maintainers": {
+              "type": "array",
+              "items": {"type": "string"}
+            }
+          }
+        },
+        "tech": {
+          "type": "object",
+          "properties": {
+            "protocols": {
+              "type": "array",
+              "items": {"type": "string"}
+            },
+            "encryption": {
+              "type": "object",
+              "properties": {
+                "deprecated": {
+                  "type": "array",
+                  "items": {"type": "string"}
+                },
+                "current": {
+                  "type": "array",
+                  "items": {"type": "string"}
+                },
+                "recommended": {"type": "string"}
+              }
+            },
+            "transport": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "enum": ["TCP", "UDP", "QUIC", "WebSocket", "HTTP/2", "HTTP/3", "mKCP"]
+              }
+            },
+            "ports": {
+              "type": "object",
+              "properties": {
+                "default": {"type": "integer"},
+                "recommended": {
+                  "type": "array",
+                  "items": {"type": "integer"}
+                }
+              }
+            }
+          }
+        },
+        "status": {
+          "type": "object",
+          "required": ["availability", "china_usability", "last_assessment"],
+          "properties": {
+            "availability": {
+              "type": "string",
+              "enum": ["active", "maintained", "deprecated", "obsolete"]
+            },
+            "china_usability": {
+              "type": "string",
+              "enum": ["high", "medium", "low", "none"]
+            },
+            "recommendation": {"type": "string"},
+            "last_assessment": {
+              "type": "string",
+              "pattern": "^\\d{4}-\\d{2}$"
+            }
+          }
+        },
+        "ratings": {
+          "type": "object",
+          "required": ["performance", "security", "stability", "stealth", "ease_of_use"],
+          "properties": {
+            "performance": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 5
+            },
+            "security": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 5
+            },
+            "stability": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 5
+            },
+            "stealth": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 5,
+              "description": "隐蔽性评分"
+            },
+            "ease_of_use": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 5
+            },
+            "documentation": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 5
+            },
+            "community": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 5
+            }
+          }
+        },
+        "pros": {
+          "type": "array",
+          "items": {"type": "string"},
+          "description": "优点列表"
+        },
+        "cons": {
+          "type": "array",
+          "items": {"type": "string"},
+          "description": "缺点列表"
+        },
+        "use_cases": {
+          "type": "object",
+          "properties": {
+            "recommended": {
+              "type": "array",
+              "items": {"type": "string"}
+            },
+            "not_recommended": {
+              "type": "array",
+              "items": {"type": "string"}
+            }
+          }
+        },
+        "relationships": {
+          "type": "object",
+          "properties": {
+            "predecessor": {
+              "type": "array",
+              "items": {"type": "string"}
+            },
+            "successor": {
+              "type": "array",
+              "items": {"type": "string"}
+            },
+            "alternatives": {
+              "type": "array",
+              "items": {"type": "string"}
+            },
+            "compatible_with": {
+              "type": "array",
+              "items": {"type": "string"}
+            }
+          }
+        },
+        "links": {
+          "type": "object",
+          "properties": {
+            "official": {"type": "string", "format": "uri"},
+            "github": {"type": "string", "format": "uri"},
+            "documentation": {"type": "string", "format": "uri"}
+          }
+        },
+        "platforms": {
+          "type": "object",
+          "properties": {
+            "server": {
+              "type": "array",
+              "items": {"type": "string"}
+            },
+            "client": {
+              "type": "array",
+              "items": {"type": "string"}
+            }
+          }
+        },
+        "clients": {
+          "type": "object",
+          "description": "推荐客户端",
+          "properties": {
+            "windows": {"type": "array", "items": {"type": "string"}},
+            "macos": {"type": "array", "items": {"type": "string"}},
+            "linux": {"type": "array", "items": {"type": "string"}},
+            "android": {"type": "array", "items": {"type": "string"}},
+            "ios": {"type": "array", "items": {"type": "string"}}
+          }
+        },
+        "benchmarks": {
+          "type": "string",
+          "description": "性能测试数据文件路径"
+        },
+        "tags": {
+          "type": "array",
+          "items": {"type": "string"},
+          "description": "标签列表（用于搜索和分类）"
+        }
+      }
+    },
+
+    "protocol": {
+      "type": "object",
+      "required": ["id", "name", "type", "version"],
+      "properties": {
+        "id": {"type": "string"},
+        "name": {"type": "string"},
+        "type": {
+          "type": "string",
+          "enum": ["proxy", "vpn", "tunnel", "obfuscation"]
+        },
+        "version": {"type": "string"},
+        "rfc": {"type": "string"},
+        "specification_url": {"type": "string", "format": "uri"},
+        "encryption": {
+          "type": "object",
+          "properties": {
+            "algorithms": {"type": "array", "items": {"type": "string"}},
+            "key_exchange": {"type": "string"},
+            "authentication": {"type": "string"}
+          }
+        },
+        "implementations": {
+          "type": "array",
+          "items": {"type": "string"},
+          "description": "实现此协议的工具列表"
+        }
+      }
+    },
+
+    "timeline_event": {
+      "type": "object",
+      "required": ["id", "date", "type", "title"],
+      "properties": {
+        "id": {"type": "string"},
+        "date": {
+          "type": "string",
+          "pattern": "^\\d{4}(-\\d{2})?(-\\d{2})?$"
+        },
+        "type": {
+          "type": "string",
+          "enum": [
+            "tool_release",
+            "tool_update",
+            "major_event",
+            "gfw_update",
+            "blocking_event",
+            "security_issue"
+          ]
+        },
+        "title": {"type": "string"},
+        "description": {"type": "string"},
+        "tool_id": {"type": "string"},
+        "protocol_id": {"type": "string"},
+        "significance": {
+          "type": "string",
+          "enum": ["low", "medium", "high", "critical"]
+        },
+        "impact": {"type": "string"},
+        "links": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "title": {"type": "string"},
+              "url": {"type": "string", "format": "uri"}
+            }
+          }
+        }
+      }
+    },
+
+    "benchmark": {
+      "type": "object",
+      "required": ["tool_id", "metrics"],
+      "properties": {
+        "tool_id": {"type": "string"},
+        "test_date": {"type": "string", "format": "date"},
+        "environment": {
+          "type": "object",
+          "properties": {
+            "server": {"type": "string"},
+            "client": {"type": "string"},
+            "network": {"type": "string"}
+          }
+        },
+        "metrics": {
+          "type": "object",
+          "properties": {
+            "cpu_usage": {"type": "number", "description": "CPU 使用率 (%)"},
+            "memory_mb": {"type": "number", "description": "内存占用 (MB)"},
+            "throughput_mbps": {"type": "number", "description": "吞吐量 (Mbps)"},
+            "latency_ms": {"type": "number", "description": "延迟 (ms)"},
+            "handshake_time_ms": {"type": "number", "description": "握手时间 (ms)"}
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,224 @@
+{
+  "metadata": {
+    "title": "翻墙工具多维度评分雷达图数据",
+    "description": "展示各工具在隐蔽性、性能、稳定性、易用性等维度的评分",
+    "chart_type": "radar",
+    "version": "1.0.0"
+  },
+  "dimensions": [
+    {
+      "name": "隐蔽性",
+      "name_en": "stealth",
+      "max": 5,
+      "description": "抵抗流量检测和封锁的能力"
+    },
+    {
+      "name": "性能",
+      "name_en": "performance",
+      "max": 5,
+      "description": "吞吐量和延迟表现"
+    },
+    {
+      "name": "稳定性",
+      "name_en": "stability",
+      "max": 5,
+      "description": "长期使用的可靠性"
+    },
+    {
+      "name": "易用性",
+      "name_en": "ease_of_use",
+      "max": 5,
+      "description": "配置和使用的简单程度"
+    },
+    {
+      "name": "安全性",
+      "name_en": "security",
+      "max": 5,
+      "description": "加密强度和安全机制"
+    }
+  ],
+  "tools": [
+    {
+      "id": "xray",
+      "name": "Xray (Reality)",
+      "category": "framework",
+      "china_usability": "high",
+      "recommended": true,
+      "ratings": {
+        "stealth": 5,
+        "performance": 5,
+        "stability": 5,
+        "ease_of_use": 3,
+        "security": 5
+      },
+      "overall": 4.9,
+      "color": "#ff6b6b"
+    },
+    {
+      "id": "trojan",
+      "name": "Trojan",
+      "category": "proxy",
+      "china_usability": "high",
+      "recommended": true,
+      "ratings": {
+        "stealth": 5,
+        "performance": 5,
+        "stability": 5,
+        "ease_of_use": 4,
+        "security": 5
+      },
+      "overall": 4.9,
+      "color": "#f9ca24"
+    },
+    {
+      "id": "hysteria",
+      "name": "Hysteria 2",
+      "category": "proxy",
+      "china_usability": "high",
+      "recommended": true,
+      "ratings": {
+        "stealth": 4,
+        "performance": 5,
+        "stability": 4,
+        "ease_of_use": 4,
+        "security": 5
+      },
+      "overall": 4.6,
+      "color": "#4ecdc4"
+    },
+    {
+      "id": "naiveproxy",
+      "name": "NaiveProxy",
+      "category": "proxy",
+      "china_usability": "high",
+      "recommended": true,
+      "ratings": {
+        "stealth": 5,
+        "performance": 4,
+        "stability": 5,
+        "ease_of_use": 3,
+        "security": 5
+      },
+      "overall": 4.2,
+      "color": "#6c5ce7"
+    },
+    {
+      "id": "v2ray",
+      "name": "V2Ray",
+      "category": "framework",
+      "china_usability": "medium",
+      "recommended": false,
+      "ratings": {
+        "stealth": 4,
+        "performance": 4,
+        "stability": 5,
+        "ease_of_use": 3,
+        "security": 5
+      },
+      "overall": 4.3,
+      "color": "#a29bfe"
+    },
+    {
+      "id": "wireguard",
+      "name": "WireGuard",
+      "category": "vpn",
+      "china_usability": "low",
+      "recommended": false,
+      "ratings": {
+        "stealth": 2,
+        "performance": 5,
+        "stability": 5,
+        "ease_of_use": 4,
+        "security": 5
+      },
+      "overall": 4.8,
+      "color": "#45b7d1",
+      "note": "海外使用推荐"
+    },
+    {
+      "id": "shadowsocks",
+      "name": "Shadowsocks",
+      "category": "proxy",
+      "china_usability": "low",
+      "recommended": false,
+      "ratings": {
+        "stealth": 2,
+        "performance": 4,
+        "stability": 3,
+        "ease_of_use": 5,
+        "security": 4
+      },
+      "overall": 3.7,
+      "color": "#95afc0"
+    },
+    {
+      "id": "openvpn",
+      "name": "OpenVPN",
+      "category": "vpn",
+      "china_usability": "none",
+      "recommended": false,
+      "ratings": {
+        "stealth": 1,
+        "performance": 3,
+        "stability": 5,
+        "ease_of_use": 3,
+        "security": 5
+      },
+      "overall": 4.2,
+      "color": "#fd79a8",
+      "note": "企业级VPN，中国不可用"
+    },
+    {
+      "id": "tor",
+      "name": "Tor",
+      "category": "anonymity",
+      "china_usability": "low",
+      "recommended": false,
+      "ratings": {
+        "stealth": 3,
+        "performance": 1,
+        "stability": 3,
+        "ease_of_use": 3,
+        "security": 5
+      },
+      "overall": 3.8,
+      "color": "#636e72",
+      "note": "匿名性极高，但速度慢"
+    },
+    {
+      "id": "outline",
+      "name": "Outline",
+      "category": "proxy",
+      "china_usability": "low",
+      "recommended": false,
+      "ratings": {
+        "stealth": 2,
+        "performance": 4,
+        "stability": 4,
+        "ease_of_use": 5,
+        "security": 4
+      },
+      "overall": 3.9,
+      "color": "#55efc4",
+      "note": "新手友好"
+    }
+  ],
+  "comparison_groups": {
+    "china_recommended": {
+      "name": "中国大陆推荐",
+      "tools": ["xray", "trojan", "hysteria", "naiveproxy"]
+    },
+    "overseas_vpn": {
+      "name": "海外VPN",
+      "tools": ["wireguard", "openvpn"]
+    },
+    "deprecated": {
+      "name": "已淘汰",
+      "tools": ["shadowsocks", "shadowsocksr"]
+    },
+    "special_purpose": {
+      "name": "特殊用途",
+      "tools": ["tor", "outline"]
+    }
+  }
+}

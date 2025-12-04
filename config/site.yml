@@ -1,0 +1,74 @@
+# 网站全局配置
+---
+site:
+  title: "GFW 绕过工具知识库"
+  description: "全面记录翻墙工具技术演进的开源知识库"
+  keywords:
+    - GFW
+    - 翻墙
+    - VPN
+    - 代理
+    - Shadowsocks
+    - V2Ray
+    - Trojan
+    - Xray
+  author: "GFW Research Community"
+  language: zh-CN
+  url: "https://gfw-tools.example.com"
+  logo: "/assets/images/logo.png"
+  favicon: "/assets/images/favicon.ico"
+
+# 版本信息
+version:
+  current: "1.0.0"
+  last_updated: "2024-12-04"
+
+# 主题配置
+theme:
+  primary_color: "#1976D2"
+  secondary_color: "#424242"
+  accent_color: "#FF9800"
+  dark_mode: true
+  default_mode: "auto"  # light/dark/auto
+
+# 功能开关
+features:
+  search: true
+  comments: false  # 后期可集成 giscus
+  analytics: false
+  pwa: false
+  i18n: false  # 多语言支持（预留）
+  export: true  # 数据导出功能
+  comparison: true  # 对比功能
+  timeline: true  # 时间线可视化
+
+# 内容配置
+content:
+  tools_per_page: 12
+  show_deprecated: true  # 是否显示已废弃工具
+  default_sort: "rating"  # rating/date/name
+  date_format: "YYYY-MM-DD"
+
+# 社交链接
+social:
+  github: "https://github.com/your-org/gfw-tools-kb"
+  twitter: ""
+  telegram: ""
+
+# SEO 配置
+seo:
+  enable_sitemap: true
+  enable_robots: true
+  og_image: "/assets/images/og-image.png"
+
+# 数据源路径
+data_paths:
+  tools: "data/tools.json"
+  protocols: "data/protocols.json"
+  timeline: "data/timeline.json"
+  comparisons: "data/comparisons/"
+
+# 外部资源 CDN
+cdn:
+  echarts: "https://cdn.jsdelivr.net/npm/echarts@5/dist/echarts.min.js"
+  d3: "https://cdn.jsdelivr.net/npm/d3@7/dist/d3.min.js"

@@ -1,0 +1,264 @@
+{
+  "metadata": {
+    "version": "2.0.0",
+    "last_updated": "2024-12-04",
+    "total_tools": 12,
+    "description": "GFW 绕过工具索引数据 - 包含完整的工具、VPN和客户端"
+  },
+  "tools": [
+    {
+      "id": "xray",
+      "name": "Xray",
+      "category": "framework",
+      "generation": 4,
+      "status": "active",
+      "china_usability": "high",
+      "overall_rating": 4.9,
+      "last_updated": "2024-11",
+      "recommended": true,
+      "path": "tools/xray/",
+      "metadata_file": "tools/xray/metadata.yml",
+      "tags": ["proxy", "multi-protocol", "xtls", "reality", "vless", "active", "recommended", "high-performance", "stealth"]
+    },
+    {
+      "id": "trojan",
+      "name": "Trojan",
+      "category": "proxy",
+      "generation": 4,
+      "status": "active",
+      "china_usability": "high",
+      "overall_rating": 4.9,
+      "last_updated": "2024-10",
+      "recommended": true,
+      "path": "tools/trojan/",
+      "metadata_file": "tools/trojan/metadata.yml",
+      "tags": ["proxy", "tls", "https", "trojan", "active", "recommended", "stable", "stealth", "simple"]
+    },
+    {
+      "id": "hysteria",
+      "name": "Hysteria 2",
+      "category": "proxy",
+      "generation": 4,
+      "status": "active",
+      "china_usability": "high",
+      "overall_rating": 4.6,
+      "last_updated": "2024-11",
+      "recommended": true,
+      "path": "tools/hysteria/",
+      "metadata_file": "tools/hysteria/metadata.yml",
+      "tags": ["proxy", "quic", "udp", "mobile", "high-performance", "weak-network", "active", "recommended", "modern"]
+    },
+    {
+      "id": "v2ray",
+      "name": "V2Ray",
+      "category": "framework",
+      "generation": 4,
+      "status": "maintained",
+      "china_usability": "medium",
+      "overall_rating": 4.3,
+      "last_updated": "2024-10",
+      "recommended": false,
+      "path": "tools/v2ray/",
+      "metadata_file": "tools/v2ray/metadata.yml",
+      "tags": ["framework", "multi-protocol", "vmess", "maintained", "complex", "powerful", "routing"]
+    },
+    {
+      "id": "naiveproxy",
+      "name": "NaiveProxy",
+      "category": "proxy",
+      "generation": 4,
+      "status": "active",
+      "china_usability": "high",
+      "overall_rating": 4.2,
+      "last_updated": "2024-11",
+      "recommended": true,
+      "path": "tools/naiveproxy/",
+      "metadata_file": "tools/naiveproxy/metadata.yml",
+      "tags": ["proxy", "chromium", "http2", "http3", "tls", "stealth", "advanced", "niche", "high-security"]
+    },
+    {
+      "id": "shadowsocks",
+      "name": "Shadowsocks",
+      "category": "proxy",
+      "generation": 3,
+      "status": "deprecated",
+      "china_usability": "low",
+      "overall_rating": 3.7,
+      "last_updated": "2023-08",
+      "recommended": false,
+      "path": "tools/shadowsocks/",
+      "metadata_file": "tools/shadowsocks/metadata.yml",
+      "tags": ["proxy", "socks5", "deprecated", "historical", "simple", "lightweight", "chinese-origin"]
+    },
+    {
+      "id": "shadowsocksr",
+      "name": "ShadowsocksR",
+      "category": "proxy",
+      "generation": 3,
+      "status": "obsolete",
+      "china_usability": "none",
+      "overall_rating": 2.8,
+      "last_updated": "2017-11",
+      "recommended": false,
+      "path": "tools/shadowsocksr/",
+      "metadata_file": "tools/shadowsocksr/metadata.yml",
+      "tags": ["proxy", "socks5", "obsolete", "deprecated", "controversial", "historical", "security-issues"]
+    },
+    {
+      "id": "openvpn",
+      "name": "OpenVPN",
+      "category": "vpn",
+      "generation": 2,
+      "status": "active",
+      "china_usability": "none",
+      "overall_rating": 4.2,
+      "last_updated": "2024-10",
+      "recommended": false,
+      "path": "tools/openvpn/",
+      "metadata_file": "tools/openvpn/metadata.yml",
+      "tags": ["vpn", "ssl", "enterprise", "historical", "blocked-in-china", "open-source", "mature"]
+    },
+    {
+      "id": "wireguard",
+      "name": "WireGuard",
+      "category": "vpn",
+      "generation": 4,
+      "status": "active",
+      "china_usability": "low",
+      "overall_rating": 4.8,
+      "last_updated": "2024-10",
+      "recommended": false,
+      "path": "tools/wireguard/",
+      "metadata_file": "tools/wireguard/metadata.yml",
+      "tags": ["vpn", "modern", "high-performance", "kernel-level", "udp", "simple", "open-source"]
+    },
+    {
+      "id": "tor",
+      "name": "Tor",
+      "category": "anonymity",
+      "generation": 6,
+      "status": "active",
+      "china_usability": "low",
+      "overall_rating": 3.8,
+      "last_updated": "2024-11",
+      "recommended": false,
+      "path": "tools/tor/",
+      "metadata_file": "tools/tor/metadata.yml",
+      "tags": ["anonymity", "darknet", "privacy", "decentralized", "slow", "onion-routing", "non-profit"]
+    },
+    {
+      "id": "outline",
+      "name": "Outline",
+      "category": "proxy",
+      "generation": 4,
+      "status": "active",
+      "china_usability": "low",
+      "overall_rating": 3.9,
+      "last_updated": "2024-10",
+      "recommended": false,
+      "path": "tools/outline/",
+      "metadata_file": "tools/outline/metadata.yml",
+      "tags": ["shadowsocks", "easy-to-use", "google", "non-profit", "graphical", "beginner-friendly"]
+    },
+    {
+      "id": "clash",
+      "name": "Clash",
+      "category": "client",
+      "generation": 4,
+      "status": "deprecated",
+      "china_usability": "N/A",
+      "overall_rating": 4.5,
+      "last_updated": "2023-11",
+      "recommended": true,
+      "path": "tools/clash/",
+      "metadata_file": "tools/clash/metadata.yml",
+      "tags": ["client", "rule-based", "multi-protocol", "graphical", "deprecated", "popular", "community-maintained"]
+    }
+  ],
+  "categories": {
+    "framework": {
+      "name": "多协议框架",
+      "description": "支持多种协议的综合性代理框架",
+      "count": 2
+    },
+    "proxy": {
+      "name": "代理工具",
+      "description": "专注于特定协议的代理工具",
+      "count": 6
+    },
+    "vpn": {
+      "name": "VPN 工具",
+      "description": "虚拟私人网络工具",
+      "count": 2
+    },
+    "anonymity": {
+      "name": "匿名网络",
+      "description": "注重匿名性的网络工具",
+      "count": 1
+    },
+    "client": {
+      "name": "客户端工具",
+      "description": "代理客户端和管理工具",
+      "count": 1
+    }
+  },
+  "statistics": {
+    "by_generation": {
+      "1": 0,
+      "2": 1,
+      "3": 2,
+      "4": 8,
+      "5": 0,
+      "6": 1
+    },
+    "by_status": {
+      "active": 7,
+      "maintained": 1,
+      "deprecated": 3,
+      "obsolete": 1
+    },
+    "by_usability": {
+      "high": 4,
+      "medium": 1,
+      "low": 5,
+      "none": 2
+    },
+    "recommended_count": 5,
+    "total_tags": 75
+  },
+  "recommendations": {
+    "2024": {
+      "first_choice": ["xray", "trojan"],
+      "mobile_network": ["hysteria"],
+      "high_stealth": ["naiveproxy", "xray"],
+      "beginners": ["trojan", "outline"],
+      "advanced": ["xray", "naiveproxy"],
+      "deprecated": ["shadowsocks", "shadowsocksr"],
+      "client": ["clash"],
+      "overseas_vpn": ["wireguard"],
+      "anonymity": ["tor"]
+    }
+  },
+  "use_case_matrix": {
+    "china_mainland_daily": {
+      "recommended": ["xray", "trojan", "hysteria"],
+      "not_recommended": ["openvpn", "wireguard", "shadowsocks", "shadowsocksr", "tor"]
+    },
+    "overseas_use": {
+      "recommended": ["wireguard", "openvpn", "xray"],
+      "not_recommended": []
+    },
+    "high_anonymity": {
+      "recommended": ["tor", "naiveproxy"],
+      "not_recommended": ["shadowsocks", "outline"]
+    },
+    "mobile_network": {
+      "recommended": ["hysteria", "xray"],
+      "not_recommended": ["tor"]
+    },
+    "beginners": {
+      "recommended": ["outline", "trojan"],
+      "not_recommended": ["v2ray", "naiveproxy"]
+    }
+  }
+}

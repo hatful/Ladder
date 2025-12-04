@@ -1,0 +1,333 @@
+{
+  "metadata": {
+    "title": "翻墙工具世代演进数据",
+    "description": "展示6个世代的工具数量、特征和演进趋势",
+    "chart_type": "sankey/river",
+    "version": "1.0.0"
+  },
+  "generations": [
+    {
+      "id": 1,
+      "name": "第一代",
+      "name_en": "Generation 1",
+      "period": "1990s-2008",
+      "description": "HTTP/SOCKS 代理",
+      "characteristics": [
+        "简单明文传输",
+        "无加密或弱加密",
+        "易被识别和封锁",
+        "配置简单"
+      ],
+      "tools": [
+        "HTTP Proxy",
+        "SOCKS5 Proxy"
+      ],
+      "tool_count": 0,
+      "status": "完全失效",
+      "effectiveness": 0,
+      "color": "#95afc0"
+    },
+    {
+      "id": 2,
+      "name": "第二代",
+      "name_en": "Generation 2",
+      "period": "2000-2012",
+      "description": "传统 VPN",
+      "characteristics": [
+        "加密隧道",
+        "特征明显",
+        "易被DPI识别",
+        "企业级成熟"
+      ],
+      "tools": [
+        "OpenVPN",
+        "PPTP",
+        "L2TP/IPSec"
+      ],
+      "tool_count": 1,
+      "status": "在中国失效",
+      "effectiveness": 10,
+      "color": "#fd79a8"
+    },
+    {
+      "id": 3,
+      "name": "第三代",
+      "name_en": "Generation 3",
+      "period": "2011-2017",
+      "description": "混淆代理",
+      "characteristics": [
+        "流量混淆",
+        "轻量高效",
+        "社区驱动",
+        "已被深度识别"
+      ],
+      "tools": [
+        "Shadowsocks",
+        "ShadowsocksR"
+      ],
+      "tool_count": 2,
+      "status": "基本失效",
+      "effectiveness": 20,
+      "color": "#ffeaa7"
+    },
+    {
+      "id": 4,
+      "name": "第四代",
+      "name_en": "Generation 4",
+      "period": "2017-至今",
+      "description": "现代混淆协议",
+      "characteristics": [
+        "深度伪装",
+        "难以识别",
+        "多协议支持",
+        "性能优秀"
+      ],
+      "tools": [
+        "Xray",
+        "Trojan",
+        "Hysteria 2",
+        "NaiveProxy",
+        "V2Ray",
+        "WireGuard",
+        "Outline",
+        "Clash"
+      ],
+      "tool_count": 8,
+      "status": "主流方案",
+      "effectiveness": 90,
+      "color": "#74b9ff"
+    },
+    {
+      "id": 5,
+      "name": "第五代",
+      "name_en": "Generation 5",
+      "period": "2016-至今",
+      "description": "插件化混淆",
+      "characteristics": [
+        "可插拔传输层",
+        "灵活性高",
+        "融入第四代"
+      ],
+      "tools": [],
+      "tool_count": 0,
+      "status": "概念性，已融入第四代",
+      "effectiveness": 85,
+      "color": "#a29bfe"
+    },
+    {
+      "id": 6,
+      "name": "第六代",
+      "name_en": "Generation 6",
+      "period": "2019-至今",
+      "description": "去中心化匿名网络",
+      "characteristics": [
+        "洋葱路由",
+        "极高匿名性",
+        "去中心化",
+        "速度慢"
+      ],
+      "tools": [
+        "Tor"
+      ],
+      "tool_count": 1,
+      "status": "特殊用途",
+      "effectiveness": 60,
+      "color": "#636e72"
+    }
+  ],
+  "evolution_flow": {
+    "description": "工具世代演进流向图数据",
+    "flows": [
+      {
+        "from": "Generation 1",
+        "to": "Generation 2",
+        "value": 100,
+        "label": "加密需求"
+      },
+      {
+        "from": "Generation 2",
+        "to": "Generation 3",
+        "value": 80,
+        "label": "被封锁"
+      },
+      {
+        "from": "Generation 3",
+        "to": "Generation 4",
+        "value": 90,
+        "label": "深度识别"
+      },
+      {
+        "from": "Generation 3",
+        "to": "Generation 6",
+        "value": 10,
+        "label": "匿名需求"
+      },
+      {
+        "from": "Generation 4",
+        "to": "Generation 5",
+        "value": 30,
+        "label": "插件化"
+      },
+      {
+        "from": "Generation 5",
+        "to": "Generation 4",
+        "value": 30,
+        "label": "融合"
+      }
+    ]
+  },
+  "statistics_by_generation": {
+    "by_generation": {
+      "1": {
+        "count": 0,
+        "percentage": 0,
+        "status": "obsolete"
+      },
+      "2": {
+        "count": 1,
+        "percentage": 8.3,
+        "status": "deprecated"
+      },
+      "3": {
+        "count": 2,
+        "percentage": 16.7,
+        "status": "deprecated"
+      },
+      "4": {
+        "count": 8,
+        "percentage": 66.7,
+        "status": "active"
+      },
+      "5": {
+        "count": 0,
+        "percentage": 0,
+        "status": "conceptual"
+      },
+      "6": {
+        "count": 1,
+        "percentage": 8.3,
+        "status": "special"
+      }
+    }
+  },
+  "technology_trends": [
+    {
+      "year": 2000,
+      "gen1": 100,
+      "gen2": 20,
+      "gen3": 0,
+      "gen4": 0,
+      "gen5": 0,
+      "gen6": 0
+    },
+    {
+      "year": 2005,
+      "gen1": 80,
+      "gen2": 60,
+      "gen3": 0,
+      "gen4": 0,
+      "gen5": 0,
+      "gen6": 0
+    },
+    {
+      "year": 2010,
+      "gen1": 40,
+      "gen2": 80,
+      "gen3": 10,
+      "gen4": 0,
+      "gen5": 0,
+      "gen6": 0
+    },
+    {
+      "year": 2012,
+      "gen1": 20,
+      "gen2": 60,
+      "gen3": 50,
+      "gen4": 0,
+      "gen5": 0,
+      "gen6": 0
+    },
+    {
+      "year": 2015,
+      "gen1": 5,
+      "gen2": 30,
+      "gen3": 80,
+      "gen4": 20,
+      "gen5": 0,
+      "gen6": 0
+    },
+    {
+      "year": 2017,
+      "gen1": 0,
+      "gen2": 15,
+      "gen3": 70,
+      "gen4": 50,
+      "gen5": 10,
+      "gen6": 0
+    },
+    {
+      "year": 2020,
+      "gen1": 0,
+      "gen2": 10,
+      "gen3": 30,
+      "gen4": 85,
+      "gen5": 30,
+      "gen6": 10
+    },
+    {
+      "year": 2022,
+      "gen1": 0,
+      "gen2": 5,
+      "gen3": 15,
+      "gen4": 90,
+      "gen5": 40,
+      "gen6": 15
+    },
+    {
+      "year": 2024,
+      "gen1": 0,
+      "gen2": 5,
+      "gen3": 10,
+      "gen4": 95,
+      "gen5": 45,
+      "gen6": 20
+    }
+  ],
+  "key_innovations": [
+    {
+      "generation": 2,
+      "innovation": "加密隧道",
+      "impact": "基础安全保障"
+    },
+    {
+      "generation": 3,
+      "innovation": "流量混淆",
+      "impact": "对抗特征识别"
+    },
+    {
+      "generation": 4,
+      "innovation": "深度伪装",
+      "impact": "完美模拟正常流量"
+    },
+    {
+      "generation": 4,
+      "innovation": "Reality协议",
+      "impact": "无证书TLS窃取"
+    },
+    {
+      "generation": 4,
+      "innovation": "QUIC优化",
+      "impact": "弱网环境性能提升"
+    },
+    {
+      "generation": 5,
+      "innovation": "可插拔传输",
+      "impact": "灵活性和适应性"
+    },
+    {
+      "generation": 6,
+      "innovation": "去中心化",
+      "impact": "极高匿名性"
+    }
+  ]
+}

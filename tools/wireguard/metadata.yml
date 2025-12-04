@@ -1,0 +1,108 @@
+# WireGuard 元数据
+---
+id: wireguard
+name: WireGuard
+alias: [WG]
+version:
+  current: "1.0.20211208"
+  first: "0.0.20161209"
+
+category: vpn
+subcategory: kernel-level
+generation: 4
+
+timeline:
+  created: "2016-06"
+  last_updated: "2024-10"
+  active_development: true
+  mainstream_period: "2020-至今"
+
+author:
+  original: Jason A. Donenfeld
+  maintainers: [WireGuard项目团队]
+
+tech:
+  protocols: [WireGuard]
+  encryption:
+    deprecated: []
+    current:
+      - ChaCha20-Poly1305
+      - Curve25519
+      - BLAKE2s
+    recommended: ChaCha20-Poly1305
+  transport: [UDP]
+  ports:
+    default: 51820
+    recommended: [51820, 443]
+
+status:
+  availability: active
+  china_usability: low
+  recommendation: "性能最佳的现代VPN，但在中国需要混淆才能使用"
+  last_assessment: "2024-12"
+
+ratings:
+  performance: 5
+  security: 5
+  stability: 5
+  stealth: 2
+  ease_of_use: 4
+  documentation: 4
+  community: 5
+
+pros:
+  - 性能极佳，比OpenVPN快数倍
+  - 代码极简（~4000行）
+  - 内核级实现
+  - 现代密码学
+  - 配置简单
+  - 跨平台支持好
+
+cons:
+  - UDP流量特征明显
+  - 在中国需要额外混淆
+  - 相对较新
+  - 不支持TCP fallback
+
+use_cases:
+  recommended:
+    - 海外VPN使用
+    - 点对点加密
+    - 企业内网（海外）
+    - 路由器翻墙（配合混淆）
+  not_recommended:
+    - 中国大陆直接使用
+    - 需要TCP的场景
+
+relationships:
+  predecessor: [OpenVPN, IPSec]
+  successor: []
+  alternatives: [OpenVPN, IKEv2]
+  compatible_with: [udp2raw, wstunnel]
+
+links:
+  official: "https://www.wireguard.com/"
+  github: "https://github.com/WireGuard"
+  documentation: "https://www.wireguard.com/quickstart/"
+
+platforms:
+  server: [Linux, FreeBSD, macOS, Windows]
+  client: [Windows, macOS, Linux, Android, iOS, OpenWrt]
+
+clients:
+  windows: [WireGuard Windows]
+  macos: [WireGuard macOS]
+  linux: [wg命令行]
+  android: [WireGuard Android]
+  ios: [WireGuard iOS]
+
+benchmarks: ""
+
+tags:
+  - vpn
+  - modern
+  - high-performance
+  - kernel-level
+  - udp
+  - simple
+  - open-source

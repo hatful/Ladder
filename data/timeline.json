@@ -1,0 +1,199 @@
+{
+  "metadata": {
+    "version": "1.0.0",
+    "last_updated": "2024-12-04",
+    "description": "GFW 和翻墙工具历史时间线数据"
+  },
+  "events": [
+    {
+      "id": "gfw-established",
+      "date": "1998",
+      "type": "gfw_update",
+      "title": "防火长城（GFW）启动",
+      "description": "中国开始建设网络审查系统，最初主要通过 IP 封锁",
+      "significance": "critical",
+      "impact": "开启了长达 20+ 年的网络审查与反审查技术对抗",
+      "category": "gfw"
+    },
+    {
+      "id": "gfw-dns-poisoning",
+      "date": "2002",
+      "type": "gfw_update",
+      "title": "GFW 部署 DNS 污染",
+      "description": "开始使用 DNS 劫持技术，返回错误的 IP 地址",
+      "significance": "high",
+      "impact": "催生了各种 DNS 防污染工具",
+      "category": "gfw"
+    },
+    {
+      "id": "gfw-dpi-deployment",
+      "date": "2009",
+      "type": "gfw_update",
+      "title": "GFW 部署深度包检测 (DPI)",
+      "description": "开始分析加密流量的元数据和模式特征",
+      "significance": "critical",
+      "impact": "传统 VPN 协议开始大规模失效",
+      "category": "gfw"
+    },
+    {
+      "id": "shadowsocks-release",
+      "date": "2012-04",
+      "type": "tool_release",
+      "title": "Shadowsocks 发布",
+      "description": "clowwindy 发布 Shadowsocks，开启混淆代理新时代",
+      "tool_id": "shadowsocks",
+      "significance": "critical",
+      "impact": "revolutionary",
+      "category": "tool",
+      "links": []
+    },
+    {
+      "id": "gfw-active-probing",
+      "date": "2012",
+      "type": "gfw_update",
+      "title": "GFW 开始主动探测",
+      "description": "对可疑服务器进行主动连接尝试，识别代理服务",
+      "significance": "high",
+      "impact": "提高了对代理服务器的识别能力",
+      "category": "gfw"
+    },
+    {
+      "id": "shadowsocks-author-stopped",
+      "date": "2015-08",
+      "type": "major_event",
+      "title": "Shadowsocks 作者被约谈",
+      "description": "作者 clowwindy 被警方约谈，删除 GitHub 仓库和相关讨论",
+      "tool_id": "shadowsocks",
+      "significance": "critical",
+      "impact": "作者停止开发，社区接手维护",
+      "category": "event"
+    },
+    {
+      "id": "shadowsocksr-fork",
+      "date": "2015-09",
+      "type": "tool_release",
+      "title": "ShadowsocksR 分叉",
+      "description": "breakwa11 从 Shadowsocks 分叉创建 SSR，增加混淆功能",
+      "tool_id": "shadowsocksR",
+      "significance": "high",
+      "impact": "提供了更强的混淆能力，但引发社区分裂",
+      "category": "tool"
+    },
+    {
+      "id": "v2ray-release",
+      "date": "2015-09",
+      "type": "tool_release",
+      "title": "V2Ray 项目启动",
+      "description": "Project V 发布 V2Ray，引入 VMess 协议",
+      "tool_id": "v2ray",
+      "significance": "critical",
+      "impact": "多协议框架成为主流",
+      "category": "tool"
+    },
+    {
+      "id": "gfw-ml-detection",
+      "date": "2017",
+      "type": "gfw_update",
+      "title": "GFW 部署机器学习流量识别",
+      "description": "开始使用机器学习算法识别代理流量特征",
+      "significance": "critical",
+      "impact": "Shadowsocks 等工具开始被大规模识别",
+      "category": "gfw"
+    },
+    {
+      "id": "trojan-release",
+      "date": "2018-10",
+      "type": "tool_release",
+      "title": "Trojan 发布",
+      "description": "Trojan 项目发布，完全伪装成 HTTPS 流量",
+      "tool_id": "trojan",
+      "significance": "high",
+      "impact": "\"不可识别\"成为设计核心理念",
+      "category": "tool"
+    },
+    {
+      "id": "gfw-tls-fingerprint",
+      "date": "2020",
+      "type": "gfw_update",
+      "title": "GFW 开始 TLS 指纹识别",
+      "description": "通过 TLS 握手特征识别代理工具",
+      "significance": "high",
+      "impact": "促使工具开发更完善的 TLS 伪装",
+      "category": "gfw"
+    },
+    {
+      "id": "xray-fork",
+      "date": "2020-11",
+      "type": "tool_release",
+      "title": "Xray 项目创建",
+      "description": "RPRX 从 V2Ray 分叉创建 Xray，引入 XTLS 和 VLESS",
+      "tool_id": "xray",
+      "significance": "critical",
+      "impact": "性能和隐蔽性的双重突破",
+      "category": "tool"
+    },
+    {
+      "id": "hysteria-release",
+      "date": "2021-10",
+      "type": "tool_release",
+      "title": "Hysteria 发布",
+      "description": "基于 QUIC 的高性能代理协议发布",
+      "tool_id": "hysteria",
+      "significance": "high",
+      "impact": "为弱网环境提供优秀解决方案",
+      "category": "tool"
+    },
+    {
+      "id": "shadowsocks-2022",
+      "date": "2022-09",
+      "type": "tool_update",
+      "title": "Shadowsocks 2022 协议发布",
+      "description": "全新的 Shadowsocks 加密规范，修复安全问题",
+      "tool_id": "shadowsocks",
+      "significance": "medium",
+      "impact": "尝试复兴 Shadowsocks",
+      "category": "tool"
+    },
+    {
+      "id": "xray-reality",
+      "date": "2023-01",
+      "type": "tool_update",
+      "title": "Xray Reality 协议发布",
+      "description": "革命性的无证书伪装协议，窃取真实网站 TLS 握手",
+      "tool_id": "xray",
+      "significance": "critical",
+      "impact": "代理隐蔽性达到新高度",
+      "category": "tool"
+    },
+    {
+      "id": "hysteria-2",
+      "date": "2023-07",
+      "type": "tool_update",
+      "title": "Hysteria 2 发布",
+      "description": "完全重写的 Hysteria 协议，更强混淆和性能",
+      "tool_id": "hysteria",
+      "significance": "high",
+      "impact": "进一步优化 QUIC 代理体验",
+      "category": "tool"
+    }
+  ],
+  "categories": {
+    "gfw": "GFW 技术演进",
+    "tool": "工具发布/更新",
+    "event": "重大事件"
+  },
+  "statistics": {
+    "total_events": 16,
+    "by_type": {
+      "gfw_update": 5,
+      "tool_release": 7,
+      "tool_update": 3,
+      "major_event": 1
+    },
+    "by_significance": {
+      "critical": 9,
+      "high": 6,
+      "medium": 1
+    }
+  }
+}

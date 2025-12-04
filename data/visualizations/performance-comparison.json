@@ -1,0 +1,259 @@
+{
+  "metadata": {
+    "title": "翻墙工具性能对比数据",
+    "description": "包含吞吐量、延迟和资源占用的性能测试数据",
+    "test_environment": {
+      "server": "VPS 2C4G, 100Mbps 带宽",
+      "client": "MacBook Pro M1",
+      "network": "电信 100Mbps",
+      "test_date": "2024-11"
+    },
+    "chart_type": "bar",
+    "version": "1.0.0"
+  },
+  "throughput": {
+    "title": "吞吐量对比 (下载速度)",
+    "unit": "Mbps",
+    "max_bandwidth": 100,
+    "data": [
+      {
+        "tool": "Xray (XTLS)",
+        "value": 98,
+        "rating": 5,
+        "color": "#ff6b6b"
+      },
+      {
+        "tool": "Hysteria 2",
+        "value": 97,
+        "rating": 5,
+        "color": "#4ecdc4"
+      },
+      {
+        "tool": "WireGuard",
+        "value": 95,
+        "rating": 5,
+        "color": "#45b7d1"
+      },
+      {
+        "tool": "Trojan",
+        "value": 94,
+        "rating": 5,
+        "color": "#f9ca24"
+      },
+      {
+        "tool": "Shadowsocks",
+        "value": 90,
+        "rating": 4,
+        "color": "#95afc0"
+      },
+      {
+        "tool": "NaiveProxy",
+        "value": 88,
+        "rating": 4,
+        "color": "#6c5ce7"
+      },
+      {
+        "tool": "V2Ray (VMess)",
+        "value": 85,
+        "rating": 4,
+        "color": "#a29bfe"
+      },
+      {
+        "tool": "OpenVPN",
+        "value": 65,
+        "rating": 3,
+        "color": "#fd79a8"
+      },
+      {
+        "tool": "Tor",
+        "value": 5,
+        "rating": 1,
+        "color": "#636e72"
+      }
+    ]
+  },
+  "latency": {
+    "title": "延迟对比 (ping google.com)",
+    "unit": "ms",
+    "description": "数值越低越好",
+    "data": [
+      {
+        "tool": "WireGuard",
+        "value": 170,
+        "rating": 5
+      },
+      {
+        "tool": "Hysteria 2",
+        "value": 175,
+        "rating": 5,
+        "note": "移动网络更优"
+      },
+      {
+        "tool": "Xray",
+        "value": 180,
+        "rating": 5
+      },
+      {
+        "tool": "Shadowsocks",
+        "value": 180,
+        "rating": 4
+      },
+      {
+        "tool": "Trojan",
+        "value": 185,
+        "rating": 4
+      },
+      {
+        "tool": "NaiveProxy",
+        "value": 190,
+        "rating": 4
+      },
+      {
+        "tool": "V2Ray",
+        "value": 195,
+        "rating": 4
+      },
+      {
+        "tool": "OpenVPN",
+        "value": 220,
+        "rating": 3
+      },
+      {
+        "tool": "Tor",
+        "value": 1500,
+        "rating": 1,
+        "note": "多跳中继导致"
+      }
+    ]
+  },
+  "resource_usage": {
+    "title": "资源占用对比",
+    "dimensions": ["CPU占用", "内存占用", "启动时间"],
+    "data": [
+      {
+        "tool": "WireGuard",
+        "cpu": 1,
+        "memory": 1,
+        "startup": 1,
+        "overall": 1,
+        "label": "极低"
+      },
+      {
+        "tool": "Shadowsocks",
+        "cpu": 1,
+        "memory": 1,
+        "startup": 1,
+        "overall": 1,
+        "label": "极低"
+      },
+      {
+        "tool": "Trojan",
+        "cpu": 2,
+        "memory": 2,
+        "startup": 2,
+        "overall": 2,
+        "label": "低"
+      },
+      {
+        "tool": "Xray",
+        "cpu": 2,
+        "memory": 2,
+        "startup": 2,
+        "overall": 2,
+        "label": "低"
+      },
+      {
+        "tool": "Hysteria 2",
+        "cpu": 2,
+        "memory": 2,
+        "startup": 2,
+        "overall": 2,
+        "label": "低"
+      },
+      {
+        "tool": "V2Ray",
+        "cpu": 3,
+        "memory": 3,
+        "startup": 3,
+        "overall": 3,
+        "label": "中"
+      },
+      {
+        "tool": "NaiveProxy",
+        "cpu": 3,
+        "memory": 3,
+        "startup": 2,
+        "overall": 3,
+        "label": "中"
+      },
+      {
+        "tool": "OpenVPN",
+        "cpu": 4,
+        "memory": 3,
+        "startup": 3,
+        "overall": 3,
+        "label": "高"
+      },
+      {
+        "tool": "Tor",
+        "cpu": 3,
+        "memory": 3,
+        "startup": 3,
+        "overall": 3,
+        "label": "中"
+      }
+    ]
+  },
+  "efficiency_score": {
+    "title": "综合效率评分",
+    "description": "综合吞吐量、延迟和资源占用的评分",
+    "max_score": 100,
+    "data": [
+      {
+        "tool": "Xray (XTLS)",
+        "score": 98,
+        "rank": 1
+      },
+      {
+        "tool": "WireGuard",
+        "score": 97,
+        "rank": 2
+      },
+      {
+        "tool": "Hysteria 2",
+        "score": 96,
+        "rank": 3
+      },
+      {
+        "tool": "Trojan",
+        "score": 95,
+        "rank": 4
+      },
+      {
+        "tool": "Shadowsocks",
+        "score": 88,
+        "rank": 5
+      },
+      {
+        "tool": "NaiveProxy",
+        "score": 85,
+        "rank": 6
+      },
+      {
+        "tool": "V2Ray (VMess)",
+        "score": 82,
+        "rank": 7
+      },
+      {
+        "tool": "OpenVPN",
+        "score": 65,
+        "rank": 8
+      },
+      {
+        "tool": "Tor",
+        "score": 25,
+        "rank": 9
+      }
+    ]
+  }
+}

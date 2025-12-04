@@ -1,0 +1,107 @@
+# NaiveProxy 元数据
+---
+id: naiveproxy
+name: NaiveProxy
+alias: [Naive, naïve]
+version:
+  current: "v118.0.5993.88-1"
+  first: "v70.0.0-1"
+
+category: proxy
+subcategory: chromium-based
+generation: 4
+
+timeline:
+  created: "2019-02"
+  last_updated: "2024-11"
+  active_development: true
+  mainstream_period: "2019-至今"
+
+author:
+  original: klzgrad
+  maintainers: [klzgrad]
+
+tech:
+  protocols: [HTTPS, HTTP/2, HTTP/3]
+  encryption:
+    deprecated: []
+    current: [TLS 1.3]
+    recommended: TLS 1.3
+  transport: [TCP, QUIC]
+  ports:
+    default: 443
+    recommended: [443]
+
+status:
+  availability: active
+  china_usability: high
+  recommendation: "极致隐蔽性的小众选择，流量完全像 Chrome 浏览器"
+  last_assessment: "2024-12"
+
+ratings:
+  performance: 4
+  security: 5
+  stability: 5
+  stealth: 5
+  ease_of_use: 3
+  documentation: 3
+  community: 3
+
+pros:
+  - 流量指纹与 Chrome 完全一致
+  - 抗主动探测能力极强
+  - 基于 Chromium 网络栈，安全可靠
+  - 支持 HTTP/2 和 HTTP/3
+  - 隐蔽性几乎无法超越
+
+cons:
+  - 配置相对复杂
+  - 客户端选择少
+  - 文档不够友好
+  - 社区较小
+  - 需要 Caddy forwardproxy
+
+use_cases:
+  recommended:
+    - 对隐蔽性要求极高的场景
+    - 高风险环境
+    - 技术用户
+    - 长期稳定使用
+  not_recommended:
+    - 新手用户
+    - 需要丰富客户端生态的场景
+
+relationships:
+  predecessor: []
+  successor: []
+  alternatives: [xray-reality, trojan]
+  compatible_with: [caddy]
+
+links:
+  official: ""
+  github: "https://github.com/klzgrad/naiveproxy"
+  documentation: "https://github.com/klzgrad/naiveproxy/blob/master/USAGE.txt"
+
+platforms:
+  server: [Linux, macOS, Windows]
+  client: [Windows, macOS, Linux, Android]
+
+clients:
+  windows: [NaiveProxy客户端]
+  macos: [NaiveProxy客户端]
+  linux: [NaiveProxy客户端]
+  android: [NaïveProxy for Android]
+  ios: []
+
+benchmarks: benchmarks/results.json
+
+tags:
+  - proxy
+  - chromium
+  - http2
+  - http3
+  - tls
+  - stealth
+  - advanced
+  - niche
+  - high-security

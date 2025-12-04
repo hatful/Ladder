@@ -1,0 +1,108 @@
+# OpenVPN 元数据
+---
+id: openvpn
+name: OpenVPN
+alias: [OpenVPN Community, OpenVPN Access Server]
+version:
+  current: "2.6.8"
+  first: "1.0.0"
+
+category: vpn
+subcategory: ssl-vpn
+generation: 2
+
+timeline:
+  created: "2001-05"
+  last_updated: "2024-10"
+  active_development: true
+  mainstream_period: "2002-2017"
+
+author:
+  original: James Yonan
+  maintainers: [OpenVPN Technologies, 社区]
+
+tech:
+  protocols: [OpenVPN]
+  encryption:
+    deprecated: [Blowfish]
+    current:
+      - AES-256-GCM
+      - AES-128-GCM
+      - ChaCha20-Poly1305
+    recommended: AES-256-GCM
+  transport: [TCP, UDP]
+  ports:
+    default: 1194
+    recommended: [443, 1194]
+
+status:
+  availability: active
+  china_usability: none
+  recommendation: "在中国大陆基本不可用，但在其他地区仍是主流 VPN 方案"
+  last_assessment: "2024-12"
+
+ratings:
+  performance: 3
+  security: 5
+  stability: 5
+  stealth: 1
+  ease_of_use: 3
+  documentation: 5
+  community: 5
+
+pros:
+  - 安全性经过长期验证
+  - 开源且被广泛审计
+  - 文档和社区资源丰富
+  - 跨平台支持完善
+  - 企业级应用成熟
+
+cons:
+  - 在中国大陆基本不可用
+  - 握手特征明显，易被DPI识别
+  - 配置相对复杂
+  - 性能不如现代协议
+  - 缺乏流量混淆
+
+use_cases:
+  recommended:
+    - 企业内网访问（非中国大陆）
+    - 远程办公（海外）
+    - 点对点加密通信
+    - 学习 VPN 技术
+  not_recommended:
+    - 中国大陆翻墙
+    - 需要隐蔽性的场景
+
+relationships:
+  predecessor: [PPTP, L2TP/IPSec]
+  successor: [WireGuard]
+  alternatives: [WireGuard, IKEv2/IPSec]
+  compatible_with: [pfSense, OpenWrt]
+
+links:
+  official: "https://openvpn.net/"
+  github: "https://github.com/OpenVPN/openvpn"
+  documentation: "https://openvpn.net/community-resources/"
+
+platforms:
+  server: [Linux, FreeBSD, macOS, Windows]
+  client: [Windows, macOS, Linux, Android, iOS, OpenWrt]
+
+clients:
+  windows: [OpenVPN GUI, OpenVPN Connect]
+  macos: [Tunnelblick, OpenVPN Connect]
+  linux: [openvpn命令行, NetworkManager-openvpn]
+  android: [OpenVPN for Android, OpenVPN Connect]
+  ios: [OpenVPN Connect]
+
+benchmarks: ""
+
+tags:
+  - vpn
+  - ssl
+  - enterprise
+  - historical
+  - blocked-in-china
+  - open-source
+  - mature

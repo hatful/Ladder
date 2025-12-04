@@ -1,0 +1,204 @@
+# 导航结构配置
+---
+navigation:
+  # 主导航
+  primary:
+    - title: "首页"
+      path: "/"
+      icon: "home"
+
+    - title: "工具库"
+      path: "/tools"
+      icon: "tools"
+      children:
+        - title: "所有工具"
+          path: "/tools/all"
+        - title: "当前推荐"
+          path: "/tools/recommended"
+        - title: "已废弃"
+          path: "/tools/deprecated"
+        - title: "按世代"
+          path: "/tools/by-generation"
+
+    - title: "协议"
+      path: "/protocols"
+      icon: "protocol"
+      children:
+        - title: "所有协议"
+          path: "/protocols/all"
+        - title: "加密算法"
+          path: "/protocols/encryption"
+        - title: "传输协议"
+          path: "/protocols/transport"
+
+    - title: "对比分析"
+      path: "/comparisons"
+      icon: "compare"
+      children:
+        - title: "工具对比"
+          path: "/comparisons/tools"
+        - title: "性能对比"
+          path: "/comparisons/performance"
+        - title: "安全性对比"
+          path: "/comparisons/security"
+        - title: "场景推荐"
+          path: "/comparisons/use-cases"
+
+    - title: "时间线"
+      path: "/timeline"
+      icon: "timeline"
+      children:
+        - title: "完整时间线"
+          path: "/timeline/complete"
+        - title: "GFW 演进"
+          path: "/timeline/gfw"
+        - title: "工具演进"
+          path: "/timeline/tools"
+        - title: "重大事件"
+          path: "/timeline/events"
+
+    - title: "指南"
+      path: "/guides"
+      icon: "book"
+      children:
+        - title: "新手入门"
+          path: "/guides/getting-started"
+        - title: "部署教程"
+          path: "/guides/deployment"
+        - title: "性能优化"
+          path: "/guides/optimization"
+        - title: "客户端配置"
+          path: "/guides/clients"
+        - title: "故障排查"
+          path: "/guides/troubleshooting"
+
+    - title: "概念"
+      path: "/concepts"
+      icon: "lightbulb"
+      children:
+        - title: "GFW 原理"
+          path: "/concepts/gfw"
+        - title: "加密技术"
+          path: "/concepts/encryption"
+        - title: "混淆技术"
+          path: "/concepts/obfuscation"
+        - title: "网络基础"
+          path: "/concepts/networking"
+
+    - title: "资源"
+      path: "/resources"
+      icon: "library"
+
+  # 侧边栏（工具详情页）
+  tool_sidebar:
+    - title: "概述"
+      anchor: "#overview"
+    - title: "历史演进"
+      anchor: "#history"
+    - title: "技术原理"
+      anchor: "#technical"
+    - title: "配置指南"
+      anchor: "#configuration"
+    - title: "部署教程"
+      anchor: "#deployment"
+    - title: "最佳实践"
+      anchor: "#best-practices"
+    - title: "故障排查"
+      anchor: "#troubleshooting"
+    - title: "性能测试"
+      anchor: "#benchmarks"
+    - title: "相关工具"
+      anchor: "#related"
+
+  # 快速链接
+  quick_links:
+    - title: "2024 推荐方案"
+      path: "/comparisons/2024-recommendations"
+      highlight: true
+    - title: "新手快速开始"
+      path: "/guides/quick-start"
+    - title: "如何选择工具"
+      path: "/guides/choosing-tool"
+
+# 分类标签
+categories:
+  generation:
+    - id: 1
+      name: "第一代：代理时代"
+      period: "1990s-2008"
+    - id: 2
+      name: "第二代：VPN时代"
+      period: "2000-2012"
+    - id: 3
+      name: "第三代：混淆代理"
+      period: "2011-2017"
+    - id: 4
+      name: "第四代：现代混淆"
+      period: "2017-至今"
+    - id: 5
+      name: "第五代：插件化"
+      period: "2016-至今"
+    - id: 6
+      name: "第六代：去中心化"
+      period: "2019-至今"
+
+  status:
+    - id: active
+      name: "活跃开发"
+      color: "#4CAF50"
+    - id: maintained
+      name: "维护中"
+      color: "#2196F3"
+    - id: deprecated
+      name: "已废弃"
+      color: "#FF9800"
+    - id: obsolete
+      name: "已淘汰"
+      color: "#F44336"
+
+  usability:
+    - id: high
+      name: "高可用"
+      color: "#4CAF50"
+    - id: medium
+      name: "中等"
+      color: "#FFC107"
+    - id: low
+      name: "低可用"
+      color: "#FF9800"
+    - id: none
+      name: "不可用"
+      color: "#F44336"
+
+# 筛选器配置
+filters:
+  tools:
+    - field: generation
+      label: "世代"
+      type: select
+    - field: status
+      label: "状态"
+      type: select
+    - field: china_usability
+      label: "中国可用性"
+      type: select
+    - field: category
+      label: "类别"
+      type: select
+    - field: transport
+      label: "传输协议"
+      type: checkbox
+    - field: platform
+      label: "平台支持"
+      type: checkbox
+
+  sort:
+    - field: rating
+      label: "评分"
+      direction: desc
+    - field: updated
+      label: "更新时间"
+      direction: desc
+    - field: name
+      label: "名称"
+      direction: asc

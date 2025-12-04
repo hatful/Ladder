@@ -1,0 +1,108 @@
+# V2Ray 元数据
+---
+id: v2ray
+name: V2Ray
+alias: [V2Fly, Project V]
+version:
+  current: "5.16.1"
+  first: "1.0"
+
+category: framework
+subcategory: multi-protocol
+generation: 4
+
+timeline:
+  created: "2015-09"
+  last_updated: "2024-10"
+  active_development: true
+  mainstream_period: "2017-至今"
+
+author:
+  original: Victoria Raymond
+  maintainers: [V2Fly团队, 社区贡献者]
+
+tech:
+  protocols: [VMess, VLESS, Trojan, Shadowsocks, SOCKS, HTTP]
+  encryption:
+    deprecated: [AES-128-CFB]
+    current:
+      - AES-128-GCM
+      - ChaCha20-Poly1305
+      - none (VLESS)
+    recommended: ChaCha20-Poly1305
+  transport: [TCP, mKCP, WebSocket, HTTP/2, QUIC, gRPC, DomainSocket]
+  ports:
+    default: 10086
+    recommended: [443, 8443]
+
+status:
+  availability: maintained
+  china_usability: medium
+  recommendation: "稳定的多协议框架，但建议新用户优先考虑 Xray（V2Ray 的增强版）"
+  last_assessment: "2024-12"
+
+ratings:
+  performance: 4
+  security: 5
+  stability: 5
+  stealth: 4
+  ease_of_use: 3
+  documentation: 4
+  community: 5
+
+pros:
+  - 功能强大，支持多种协议
+  - 路由功能完善
+  - 稳定性好
+  - 社区活跃
+  - 文档详细
+  - 高度可定制
+
+cons:
+  - 配置复杂，学习曲线陡峭
+  - VMess 协议有被识别风险
+  - 性能不如 Xray (无 XTLS)
+  - 对新手不够友好
+
+use_cases:
+  recommended:
+    - 需要多协议支持的场景
+    - 复杂路由需求
+    - 技术用户
+    - 学习代理技术
+  not_recommended:
+    - 新手用户（建议用 Xray）
+    - 追求极致性能（建议用 Xray）
+
+relationships:
+  predecessor: []
+  successor: [xray]
+  alternatives: [xray, trojan]
+  compatible_with: [nginx, caddy, cloudflare]
+
+links:
+  official: "https://www.v2fly.org/"
+  github: "https://github.com/v2fly/v2ray-core"
+  documentation: "https://www.v2fly.org/config/overview.html"
+
+platforms:
+  server: [Linux, FreeBSD, macOS, Windows]
+  client: [Windows, macOS, Linux, Android, iOS, OpenWrt]
+
+clients:
+  windows: [v2rayN, Qv2ray, Clash for Windows]
+  macos: [V2RayX, V2RayXS, Qv2ray, ClashX]
+  linux: [v2ray命令行, Qv2ray, v2rayA]
+  android: [v2rayNG, SagerNet]
+  ios: [Shadowrocket, Quantumult X]
+
+benchmarks: benchmarks/results.json
+
+tags:
+  - framework
+  - multi-protocol
+  - vmess
+  - maintained
+  - complex
+  - powerful
+  - routing

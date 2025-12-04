@@ -1,0 +1,406 @@
+{
+  "metadata": {
+    "title": "翻墙工具关系图数据",
+    "description": "展示工具之间的演化、分叉、依赖等关系",
+    "chart_type": "graph",
+    "version": "1.0.0"
+  },
+  "nodes": [
+    {
+      "id": "shadowsocks",
+      "name": "Shadowsocks",
+      "type": "tool",
+      "generation": 3,
+      "status": "deprecated",
+      "size": 80,
+      "color": "#95afc0",
+      "x": 200,
+      "y": 300
+    },
+    {
+      "id": "shadowsocksr",
+      "name": "ShadowsocksR",
+      "type": "tool",
+      "generation": 3,
+      "status": "obsolete",
+      "size": 40,
+      "color": "#b2bec3",
+      "x": 300,
+      "y": 250
+    },
+    {
+      "id": "outline",
+      "name": "Outline",
+      "type": "tool",
+      "generation": 4,
+      "status": "active",
+      "size": 50,
+      "color": "#55efc4",
+      "x": 250,
+      "y": 400
+    },
+    {
+      "id": "v2ray",
+      "name": "V2Ray",
+      "type": "tool",
+      "generation": 4,
+      "status": "maintained",
+      "size": 70,
+      "color": "#a29bfe",
+      "x": 400,
+      "y": 200
+    },
+    {
+      "id": "xray",
+      "name": "Xray",
+      "type": "tool",
+      "generation": 4,
+      "status": "active",
+      "size": 100,
+      "color": "#ff6b6b",
+      "x": 500,
+      "y": 150
+    },
+    {
+      "id": "trojan",
+      "name": "Trojan",
+      "type": "tool",
+      "generation": 4,
+      "status": "active",
+      "size": 90,
+      "color": "#f9ca24",
+      "x": 600,
+      "y": 250
+    },
+    {
+      "id": "trojan-go",
+      "name": "Trojan-Go",
+      "type": "tool",
+      "generation": 4,
+      "status": "active",
+      "size": 60,
+      "color": "#fdcb6e",
+      "x": 700,
+      "y": 300
+    },
+    {
+      "id": "naiveproxy",
+      "name": "NaiveProxy",
+      "type": "tool",
+      "generation": 4,
+      "status": "active",
+      "size": 70,
+      "color": "#6c5ce7",
+      "x": 600,
+      "y": 400
+    },
+    {
+      "id": "hysteria",
+      "name": "Hysteria 2",
+      "type": "tool",
+      "generation": 4,
+      "status": "active",
+      "size": 85,
+      "color": "#4ecdc4",
+      "x": 700,
+      "y": 150
+    },
+    {
+      "id": "wireguard",
+      "name": "WireGuard",
+      "type": "tool",
+      "generation": 4,
+      "status": "active",
+      "size": 95,
+      "color": "#45b7d1",
+      "x": 400,
+      "y": 450
+    },
+    {
+      "id": "openvpn",
+      "name": "OpenVPN",
+      "type": "tool",
+      "generation": 2,
+      "status": "active",
+      "size": 70,
+      "color": "#fd79a8",
+      "x": 300,
+      "y": 500
+    },
+    {
+      "id": "tor",
+      "name": "Tor",
+      "type": "tool",
+      "generation": 6,
+      "status": "active",
+      "size": 80,
+      "color": "#636e72",
+      "x": 100,
+      "y": 200
+    },
+    {
+      "id": "clash",
+      "name": "Clash",
+      "type": "client",
+      "generation": 4,
+      "status": "deprecated",
+      "size": 75,
+      "color": "#fab1a0",
+      "x": 800,
+      "y": 350
+    },
+    {
+      "id": "clash-meta",
+      "name": "Clash Meta",
+      "type": "client",
+      "generation": 4,
+      "status": "active",
+      "size": 80,
+      "color": "#e17055",
+      "x": 900,
+      "y": 350
+    },
+    {
+      "id": "vmess",
+      "name": "VMess",
+      "type": "protocol",
+      "generation": 4,
+      "status": "active",
+      "size": 50,
+      "color": "#dfe6e9",
+      "x": 450,
+      "y": 100
+    },
+    {
+      "id": "vless",
+      "name": "VLESS",
+      "type": "protocol",
+      "generation": 4,
+      "status": "active",
+      "size": 50,
+      "color": "#dfe6e9",
+      "x": 550,
+      "y": 50
+    },
+    {
+      "id": "xtls",
+      "name": "XTLS",
+      "type": "protocol",
+      "generation": 4,
+      "status": "active",
+      "size": 50,
+      "color": "#dfe6e9",
+      "x": 600,
+      "y": 80
+    },
+    {
+      "id": "reality",
+      "name": "Reality",
+      "type": "protocol",
+      "generation": 4,
+      "status": "active",
+      "size": 60,
+      "color": "#fab1a0",
+      "x": 550,
+      "y": 100
+    },
+    {
+      "id": "quic",
+      "name": "QUIC",
+      "type": "protocol",
+      "generation": 4,
+      "status": "active",
+      "size": 50,
+      "color": "#dfe6e9",
+      "x": 750,
+      "y": 100
+    },
+    {
+      "id": "chromium",
+      "name": "Chromium",
+      "type": "technology",
+      "generation": 4,
+      "status": "active",
+      "size": 50,
+      "color": "#dfe6e9",
+      "x": 650,
+      "y": 450
+    }
+  ],
+  "links": [
+    {
+      "source": "shadowsocks",
+      "target": "shadowsocksr",
+      "type": "fork",
+      "label": "分叉",
+      "value": 3,
+      "color": "#95afc0"
+    },
+    {
+      "source": "shadowsocks",
+      "target": "outline",
+      "type": "based_on",
+      "label": "基于",
+      "value": 5,
+      "color": "#95afc0"
+    },
+    {
+      "source": "v2ray",
+      "target": "xray",
+      "type": "fork",
+      "label": "分叉",
+      "value": 5,
+      "color": "#a29bfe"
+    },
+    {
+      "source": "v2ray",
+      "target": "vmess",
+      "type": "uses",
+      "label": "使用",
+      "value": 4,
+      "color": "#dfe6e9"
+    },
+    {
+      "source": "xray",
+      "target": "vless",
+      "type": "implements",
+      "label": "实现",
+      "value": 5,
+      "color": "#ff6b6b"
+    },
+    {
+      "source": "xray",
+      "target": "xtls",
+      "type": "implements",
+      "label": "实现",
+      "value": 5,
+      "color": "#ff6b6b"
+    },
+    {
+      "source": "xray",
+      "target": "reality",
+      "type": "implements",
+      "label": "实现",
+      "value": 5,
+      "color": "#ff6b6b"
+    },
+    {
+      "source": "trojan",
+      "target": "trojan-go",
+      "type": "fork",
+      "label": "分叉",
+      "value": 3,
+      "color": "#f9ca24"
+    },
+    {
+      "source": "naiveproxy",
+      "target": "chromium",
+      "type": "based_on",
+      "label": "基于",
+      "value": 5,
+      "color": "#6c5ce7"
+    },
+    {
+      "source": "hysteria",
+      "target": "quic",
+      "type": "uses",
+      "label": "使用",
+      "value": 5,
+      "color": "#4ecdc4"
+    },
+    {
+      "source": "clash",
+      "target": "clash-meta",
+      "type": "fork",
+      "label": "分叉",
+      "value": 4,
+      "color": "#fab1a0"
+    },
+    {
+      "source": "clash",
+      "target": "shadowsocks",
+      "type": "supports",
+      "label": "支持",
+      "value": 2,
+      "color": "#dfe6e9"
+    },
+    {
+      "source": "clash",
+      "target": "vmess",
+      "type": "supports",
+      "label": "支持",
+      "value": 3,
+      "color": "#dfe6e9"
+    },
+    {
+      "source": "clash",
+      "target": "trojan",
+      "type": "supports",
+      "label": "支持",
+      "value": 3,
+      "color": "#dfe6e9"
+    },
+    {
+      "source": "xray",
+      "target": "trojan",
+      "type": "compatible",
+      "label": "兼容",
+      "value": 2,
+      "color": "#dfe6e9"
+    }
+  ],
+  "categories": [
+    {
+      "id": "tool",
+      "name": "工具",
+      "color": "#74b9ff"
+    },
+    {
+      "id": "protocol",
+      "name": "协议",
+      "color": "#dfe6e9"
+    },
+    {
+      "id": "client",
+      "name": "客户端",
+      "color": "#e17055"
+    },
+    {
+      "id": "technology",
+      "name": "技术",
+      "color": "#dfe6e9"
+    }
+  ],
+  "relationship_types": [
+    {
+      "type": "fork",
+      "label": "分叉",
+      "description": "从另一个项目分叉而来"
+    },
+    {
+      "type": "based_on",
+      "label": "基于",
+      "description": "基于另一个项目构建"
+    },
+    {
+      "type": "uses",
+      "label": "使用",
+      "description": "使用某个协议或技术"
+    },
+    {
+      "type": "implements",
+      "label": "实现",
+      "description": "实现某个协议"
+    },
+    {
+      "type": "supports",
+      "label": "支持",
+      "description": "支持某个工具或协议"
+    },
+    {
+      "type": "compatible",
+      "label": "兼容",
+      "description": "与另一个工具兼容"
+    }
+  ]
+}

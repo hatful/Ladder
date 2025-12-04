@@ -1,0 +1,151 @@
+# Trojan 元数据
+---
+# 基本信息
+id: trojan
+name: Trojan
+alias: [Trojan-GFW, Trojan-Go]
+version:
+  current: "1.16.0"
+  first: "1.0.0"
+
+# 分类
+category: proxy
+subcategory: tls-based
+generation: 4
+
+# 时间信息
+timeline:
+  created: "2018-10"
+  last_updated: "2024-10"
+  active_development: true
+  mainstream_period: "2019-至今"
+
+# 作者信息
+author:
+  original: GreaterFire, trojan-gfw
+  maintainers: [trojan-gfw社区, Trojan-Go团队]
+
+# 技术栈
+tech:
+  protocols: [Trojan]
+  encryption:
+    deprecated: []
+    current:
+      - TLS 1.3
+      - AES-256-GCM
+      - ChaCha20-Poly1305
+    recommended: TLS 1.3
+  transport:
+    - TCP
+  ports:
+    default: 443
+    recommended: [443]
+
+# 状态评估
+status:
+  availability: active
+  china_usability: high
+  recommendation: "2024 年最稳定可靠的方案之一，完美伪装 HTTPS 流量"
+  last_assessment: "2024-12"
+
+# 评分 (1-5)
+ratings:
+  performance: 5
+  security: 5
+  stability: 5
+  stealth: 5
+  ease_of_use: 4
+  documentation: 5
+  community: 4
+
+# 优缺点
+pros:
+  - 流量完全像标准 HTTPS，难以识别
+  - 抗主动探测能力极强
+  - 配置相对简单
+  - 性能优秀
+  - 文档完善
+  - 稳定性好
+
+cons:
+  - 必须使用域名和 SSL 证书
+  - 必须使用 443 端口
+  - 单一协议，灵活性不如多协议框架
+  - 需要部署真实网站进行伪装
+
+# 适用场景
+use_cases:
+  recommended:
+    - 中国大陆翻墙（首选方案之一）
+    - 需要极高稳定性的场景
+    - 长期使用
+    - 企业用户
+    - 对配置简单性有要求的技术用户
+  not_recommended:
+    - 无法获取域名的场景
+    - 不能使用 443 端口的环境
+    - 需要频繁更换 IP 的场景
+
+# 关联工具
+relationships:
+  predecessor: []
+  successor: [trojan-go]
+  alternatives: [xray, v2ray, naiveproxy]
+  compatible_with: [nginx, caddy, cloudflare]
+
+# 资源链接
+links:
+  official: "https://trojan-gfw.github.io/trojan/"
+  github: "https://github.com/trojan-gfw/trojan"
+  documentation: "https://trojan-gfw.github.io/trojan/protocol"
+
+# 平台支持
+platforms:
+  server:
+    - Linux
+    - FreeBSD
+    - macOS
+    - Windows
+  client:
+    - Windows
+    - macOS
+    - Linux
+    - Android
+    - iOS
+
+# 客户端推荐
+clients:
+  windows:
+    - Trojan-Qt5
+    - v2rayN (支持 Trojan)
+    - Clash for Windows
+  macos:
+    - ClashX Pro
+    - Qv2ray
+  linux:
+    - Trojan 命令行
+    - Qv2ray
+    - Clash
+  android:
+    - Clash for Android
+    - SagerNet
+    - Shadowsocks-Android (支持 Trojan)
+  ios:
+    - Shadowrocket
+    - Quantumult X
+    - Stash
+
+# 测试数据引用
+benchmarks: benchmarks/results.json
+
+# 标签
+tags:
+  - proxy
+  - tls
+  - https
+  - trojan
+  - active
+  - recommended
+  - stable
+  - stealth
+  - simple

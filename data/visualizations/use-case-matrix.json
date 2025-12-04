@@ -1,0 +1,675 @@
+{
+  "metadata": {
+    "title": "使用场景推荐矩阵",
+    "description": "不同使用场景下的工具推荐和适配度评分",
+    "chart_type": "heatmap",
+    "version": "1.0.0"
+  },
+  "scenarios": [
+    {
+      "id": "china_daily",
+      "name": "中国大陆日常",
+      "name_en": "China Daily Use",
+      "description": "在中国大陆日常翻墙使用",
+      "priority": 1,
+      "importance": "critical"
+    },
+    {
+      "id": "mobile_network",
+      "name": "移动网络",
+      "name_en": "Mobile Network",
+      "description": "4G/5G移动网络环境",
+      "priority": 2,
+      "importance": "high"
+    },
+    {
+      "id": "high_stealth",
+      "name": "极致隐蔽",
+      "name_en": "High Stealth",
+      "description": "高风险环境，需要极致隐蔽性",
+      "priority": 3,
+      "importance": "high"
+    },
+    {
+      "id": "high_performance",
+      "name": "高性能",
+      "name_en": "High Performance",
+      "description": "追求极致性能和速度",
+      "priority": 4,
+      "importance": "medium"
+    },
+    {
+      "id": "overseas_vpn",
+      "name": "海外VPN",
+      "name_en": "Overseas VPN",
+      "description": "在海外使用VPN",
+      "priority": 5,
+      "importance": "medium"
+    },
+    {
+      "id": "high_anonymity",
+      "name": "高匿名性",
+      "name_en": "High Anonymity",
+      "description": "需要极高匿名性保护",
+      "priority": 6,
+      "importance": "medium"
+    },
+    {
+      "id": "beginners",
+      "name": "新手入门",
+      "name_en": "Beginners",
+      "description": "技术小白，追求简单易用",
+      "priority": 7,
+      "importance": "medium"
+    },
+    {
+      "id": "advanced_users",
+      "name": "技术用户",
+      "name_en": "Advanced Users",
+      "description": "技术爱好者，追求定制化",
+      "priority": 8,
+      "importance": "low"
+    }
+  ],
+  "tools": [
+    {
+      "id": "xray",
+      "name": "Xray (Reality)"
+    },
+    {
+      "id": "trojan",
+      "name": "Trojan"
+    },
+    {
+      "id": "hysteria",
+      "name": "Hysteria 2"
+    },
+    {
+      "id": "naiveproxy",
+      "name": "NaiveProxy"
+    },
+    {
+      "id": "v2ray",
+      "name": "V2Ray"
+    },
+    {
+      "id": "wireguard",
+      "name": "WireGuard"
+    },
+    {
+      "id": "shadowsocks",
+      "name": "Shadowsocks"
+    },
+    {
+      "id": "openvpn",
+      "name": "OpenVPN"
+    },
+    {
+      "id": "tor",
+      "name": "Tor"
+    },
+    {
+      "id": "outline",
+      "name": "Outline"
+    }
+  ],
+  "matrix": [
+    {
+      "scenario": "china_daily",
+      "scores": [
+        {
+          "tool": "xray",
+          "score": 5,
+          "label": "强烈推荐",
+          "reasons": ["隐蔽性极高", "性能优秀", "Reality无证书"]
+        },
+        {
+          "tool": "trojan",
+          "score": 5,
+          "label": "强烈推荐",
+          "reasons": ["稳定可靠", "配置相对简单", "长期验证"]
+        },
+        {
+          "tool": "hysteria",
+          "score": 5,
+          "label": "强烈推荐",
+          "reasons": ["移动网络优化", "弱网表现好", "QUIC协议"]
+        },
+        {
+          "tool": "naiveproxy",
+          "score": 4,
+          "label": "推荐",
+          "reasons": ["完美Chrome流量", "小众路线", "配置复杂"]
+        },
+        {
+          "tool": "v2ray",
+          "score": 3,
+          "label": "可用",
+          "reasons": ["功能强大", "建议用Xray", "配置复杂"]
+        },
+        {
+          "tool": "wireguard",
+          "score": 1,
+          "label": "不推荐",
+          "reasons": ["易被识别", "需要混淆", "效果有限"]
+        },
+        {
+          "tool": "shadowsocks",
+          "score": 1,
+          "label": "不推荐",
+          "reasons": ["已被识别", "容易被封", "不稳定"]
+        },
+        {
+          "tool": "openvpn",
+          "score": 0,
+          "label": "不可用",
+          "reasons": ["完全被封", "特征明显", "无法使用"]
+        },
+        {
+          "tool": "tor",
+          "score": 1,
+          "label": "不推荐",
+          "reasons": ["速度极慢", "需要网桥", "体验差"]
+        },
+        {
+          "tool": "outline",
+          "score": 2,
+          "label": "不推荐",
+          "reasons": ["基于SS", "可用性下降", "仅适合新手学习"]
+        }
+      ]
+    },
+    {
+      "scenario": "mobile_network",
+      "scores": [
+        {
+          "tool": "hysteria",
+          "score": 5,
+          "label": "最佳选择",
+          "reasons": ["专为移动网络优化", "高丢包容忍", "Brutal拥塞控制"]
+        },
+        {
+          "tool": "xray",
+          "score": 4,
+          "label": "推荐",
+          "reasons": ["性能好", "稳定", "多协议"]
+        },
+        {
+          "tool": "trojan",
+          "score": 4,
+          "label": "推荐",
+          "reasons": ["稳定", "资源占用低"]
+        },
+        {
+          "tool": "wireguard",
+          "score": 4,
+          "label": "推荐",
+          "reasons": ["UDP优化", "性能好", "海外使用"]
+        },
+        {
+          "tool": "naiveproxy",
+          "score": 3,
+          "label": "可用",
+          "reasons": ["HTTP/2支持好"]
+        },
+        {
+          "tool": "v2ray",
+          "score": 3,
+          "label": "可用",
+          "reasons": ["可配置多种传输"]
+        },
+        {
+          "tool": "shadowsocks",
+          "score": 2,
+          "label": "一般",
+          "reasons": ["轻量但易被封"]
+        },
+        {
+          "tool": "openvpn",
+          "score": 2,
+          "label": "一般",
+          "reasons": ["TCP性能差"]
+        },
+        {
+          "tool": "tor",
+          "score": 0,
+          "label": "不适合",
+          "reasons": ["速度太慢"]
+        },
+        {
+          "tool": "outline",
+          "score": 2,
+          "label": "一般",
+          "reasons": ["简单但效果一般"]
+        }
+      ]
+    },
+    {
+      "scenario": "high_stealth",
+      "scores": [
+        {
+          "tool": "xray",
+          "score": 5,
+          "label": "最佳选择",
+          "reasons": ["Reality窃取真实TLS", "几乎不可检测"]
+        },
+        {
+          "tool": "naiveproxy",
+          "score": 5,
+          "label": "最佳选择",
+          "reasons": ["完美Chrome流量", "小众路线"]
+        },
+        {
+          "tool": "trojan",
+          "score": 5,
+          "label": "最佳选择",
+          "reasons": ["完美HTTPS伪装", "长期验证"]
+        },
+        {
+          "tool": "hysteria",
+          "score": 3,
+          "label": "可用",
+          "reasons": ["QUIC流量特征", "可选混淆"]
+        },
+        {
+          "tool": "v2ray",
+          "score": 3,
+          "label": "可用",
+          "reasons": ["多种伪装方式"]
+        },
+        {
+          "tool": "wireguard",
+          "score": 1,
+          "label": "不推荐",
+          "reasons": ["特征明显"]
+        },
+        {
+          "tool": "shadowsocks",
+          "score": 0,
+          "label": "不适合",
+          "reasons": ["已被识别"]
+        },
+        {
+          "tool": "openvpn",
+          "score": 0,
+          "label": "不适合",
+          "reasons": ["特征明显"]
+        },
+        {
+          "tool": "tor",
+          "score": 2,
+          "label": "一般",
+          "reasons": ["高匿名但入口被封"]
+        },
+        {
+          "tool": "outline",
+          "score": 0,
+          "label": "不适合",
+          "reasons": ["基于SS，易识别"]
+        }
+      ]
+    },
+    {
+      "scenario": "high_performance",
+      "scores": [
+        {
+          "tool": "xray",
+          "score": 5,
+          "label": "最佳",
+          "reasons": ["XTLS零额外加密", "98Mbps"]
+        },
+        {
+          "tool": "hysteria",
+          "score": 5,
+          "label": "最佳",
+          "reasons": ["QUIC多路复用", "97Mbps"]
+        },
+        {
+          "tool": "wireguard",
+          "score": 5,
+          "label": "最佳",
+          "reasons": ["内核级实现", "95Mbps"]
+        },
+        {
+          "tool": "trojan",
+          "score": 5,
+          "label": "最佳",
+          "reasons": ["简单高效", "94Mbps"]
+        },
+        {
+          "tool": "shadowsocks",
+          "score": 4,
+          "label": "优秀",
+          "reasons": ["轻量快速", "90Mbps"]
+        },
+        {
+          "tool": "naiveproxy",
+          "score": 4,
+          "label": "优秀",
+          "reasons": ["HTTP/2复用", "88Mbps"]
+        },
+        {
+          "tool": "v2ray",
+          "score": 4,
+          "label": "良好",
+          "reasons": ["VMess开销", "85Mbps"]
+        },
+        {
+          "tool": "openvpn",
+          "score": 3,
+          "label": "一般",
+          "reasons": ["用户空间实现", "65Mbps"]
+        },
+        {
+          "tool": "tor",
+          "score": 0,
+          "label": "极差",
+          "reasons": ["多跳延迟", "5Mbps"]
+        },
+        {
+          "tool": "outline",
+          "score": 4,
+          "label": "优秀",
+          "reasons": ["基于SS", "性能好"]
+        }
+      ]
+    },
+    {
+      "scenario": "overseas_vpn",
+      "scores": [
+        {
+          "tool": "wireguard",
+          "score": 5,
+          "label": "首选",
+          "reasons": ["性能最佳", "配置简单", "现代加密"]
+        },
+        {
+          "tool": "openvpn",
+          "score": 4,
+          "label": "推荐",
+          "reasons": ["企业级", "生态成熟", "广泛支持"]
+        },
+        {
+          "tool": "xray",
+          "score": 3,
+          "label": "可用",
+          "reasons": ["海外也好用", "过度设计"]
+        },
+        {
+          "tool": "trojan",
+          "score": 3,
+          "label": "可用",
+          "reasons": ["稳定", "不如WG简单"]
+        },
+        {
+          "tool": "hysteria",
+          "score": 3,
+          "label": "可用",
+          "reasons": ["性能好", "配置复杂"]
+        },
+        {
+          "tool": "naiveproxy",
+          "score": 2,
+          "label": "一般",
+          "reasons": ["海外无需如此隐蔽"]
+        },
+        {
+          "tool": "v2ray",
+          "score": 2,
+          "label": "一般",
+          "reasons": ["过于复杂"]
+        },
+        {
+          "tool": "shadowsocks",
+          "score": 2,
+          "label": "一般",
+          "reasons": ["功能简单"]
+        },
+        {
+          "tool": "tor",
+          "score": 1,
+          "label": "不推荐",
+          "reasons": ["速度慢", "非VPN需求"]
+        },
+        {
+          "tool": "outline",
+          "score": 3,
+          "label": "可用",
+          "reasons": ["简单易用", "海外可靠"]
+        }
+      ]
+    },
+    {
+      "scenario": "high_anonymity",
+      "scores": [
+        {
+          "tool": "tor",
+          "score": 5,
+          "label": "首选",
+          "reasons": ["洋葱路由", "极高匿名性", "去中心化"]
+        },
+        {
+          "tool": "naiveproxy",
+          "score": 4,
+          "label": "推荐",
+          "reasons": ["完美流量伪装", "隐匿性强"]
+        },
+        {
+          "tool": "xray",
+          "score": 3,
+          "label": "可用",
+          "reasons": ["Reality高隐蔽", "非匿名设计"]
+        },
+        {
+          "tool": "trojan",
+          "score": 3,
+          "label": "可用",
+          "reasons": ["隐蔽但非匿名"]
+        },
+        {
+          "tool": "v2ray",
+          "score": 2,
+          "label": "一般",
+          "reasons": ["可配置但非专注匿名"]
+        },
+        {
+          "tool": "wireguard",
+          "score": 2,
+          "label": "一般",
+          "reasons": ["固定身份标识"]
+        },
+        {
+          "tool": "hysteria",
+          "score": 2,
+          "label": "一般",
+          "reasons": ["非匿名设计"]
+        },
+        {
+          "tool": "shadowsocks",
+          "score": 1,
+          "label": "不推荐",
+          "reasons": ["无匿名保护"]
+        },
+        {
+          "tool": "openvpn",
+          "score": 1,
+          "label": "不推荐",
+          "reasons": ["无匿名保护"]
+        },
+        {
+          "tool": "outline",
+          "score": 1,
+          "label": "不推荐",
+          "reasons": ["无匿名保护"]
+        }
+      ]
+    },
+    {
+      "scenario": "beginners",
+      "scores": [
+        {
+          "tool": "outline",
+          "score": 5,
+          "label": "最佳入门",
+          "reasons": ["5分钟部署", "图形界面", "零技术门槛"]
+        },
+        {
+          "tool": "trojan",
+          "score": 4,
+          "label": "推荐",
+          "reasons": ["配置相对简单", "文档完善", "稳定"]
+        },
+        {
+          "tool": "wireguard",
+          "score": 4,
+          "label": "推荐",
+          "reasons": ["配置简单", "性能好", "海外使用"]
+        },
+        {
+          "tool": "shadowsocks",
+          "score": 3,
+          "label": "可用",
+          "reasons": ["简单", "但已不推荐"]
+        },
+        {
+          "tool": "xray",
+          "score": 2,
+          "label": "较难",
+          "reasons": ["配置复杂", "需要学习"]
+        },
+        {
+          "tool": "hysteria",
+          "score": 2,
+          "label": "较难",
+          "reasons": ["配置有难度"]
+        },
+        {
+          "tool": "naiveproxy",
+          "score": 1,
+          "label": "不推荐",
+          "reasons": ["配置复杂", "需要技术背景"]
+        },
+        {
+          "tool": "v2ray",
+          "score": 1,
+          "label": "不推荐",
+          "reasons": ["过于复杂"]
+        },
+        {
+          "tool": "openvpn",
+          "score": 2,
+          "label": "较难",
+          "reasons": ["配置繁琐", "中国不可用"]
+        },
+        {
+          "tool": "tor",
+          "score": 3,
+          "label": "可用",
+          "reasons": ["开箱即用", "但速度慢"]
+        }
+      ]
+    },
+    {
+      "scenario": "advanced_users",
+      "scores": [
+        {
+          "tool": "xray",
+          "score": 5,
+          "label": "最佳",
+          "reasons": ["高度可定制", "多协议", "技术先进"]
+        },
+        {
+          "tool": "naiveproxy",
+          "score": 5,
+          "label": "最佳",
+          "reasons": ["技术有趣", "深度定制", "小众"]
+        },
+        {
+          "tool": "v2ray",
+          "score": 4,
+          "label": "推荐",
+          "reasons": ["功能强大", "建议用Xray"]
+        },
+        {
+          "tool": "hysteria",
+          "score": 4,
+          "label": "推荐",
+          "reasons": ["现代技术", "可深度调优"]
+        },
+        {
+          "tool": "trojan",
+          "score": 3,
+          "label": "可用",
+          "reasons": ["相对简单", "定制空间少"]
+        },
+        {
+          "tool": "wireguard",
+          "score": 4,
+          "label": "推荐",
+          "reasons": ["代码优雅", "可定制"]
+        },
+        {
+          "tool": "shadowsocks",
+          "score": 2,
+          "label": "一般",
+          "reasons": ["过于简单", "已过时"]
+        },
+        {
+          "tool": "openvpn",
+          "score": 3,
+          "label": "可用",
+          "reasons": ["功能丰富", "技术老旧"]
+        },
+        {
+          "tool": "tor",
+          "score": 3,
+          "label": "可用",
+          "reasons": ["技术有趣", "速度限制"]
+        },
+        {
+          "tool": "outline",
+          "score": 1,
+          "label": "不推荐",
+          "reasons": ["过于简单", "无定制空间"]
+        }
+      ]
+    }
+  ],
+  "recommendations_summary": {
+    "china_daily": {
+      "first_choice": ["xray", "trojan"],
+      "alternatives": ["hysteria", "naiveproxy"],
+      "avoid": ["shadowsocks", "shadowsocksr", "openvpn"]
+    },
+    "mobile_network": {
+      "first_choice": ["hysteria"],
+      "alternatives": ["xray", "trojan"],
+      "avoid": ["tor"]
+    },
+    "high_stealth": {
+      "first_choice": ["xray", "naiveproxy", "trojan"],
+      "alternatives": ["v2ray"],
+      "avoid": ["shadowsocks", "shadowsocksr", "wireguard", "openvpn"]
+    },
+    "overseas_vpn": {
+      "first_choice": ["wireguard"],
+      "alternatives": ["openvpn"],
+      "avoid": []
+    },
+    "high_anonymity": {
+      "first_choice": ["tor"],
+      "alternatives": ["naiveproxy"],
+      "avoid": ["shadowsocks", "wireguard"]
+    },
+    "beginners": {
+      "first_choice": ["outline", "trojan"],
+      "alternatives": ["wireguard"],
+      "avoid": ["v2ray", "naiveproxy", "xray"]
+    },
+    "advanced_users": {
+      "first_choice": ["xray", "naiveproxy"],
+      "alternatives": ["v2ray", "hysteria", "wireguard"],
+      "avoid": ["outline"]
+    }
+  }
+}

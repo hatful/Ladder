@@ -1,0 +1,105 @@
+# Clash 元数据
+---
+id: clash
+name: Clash
+alias: [Clash for Windows, ClashX, Clash Meta]
+version:
+  current: "1.18.0"
+  first: "0.1.0"
+
+category: client
+subcategory: rule-based-proxy
+generation: 4
+
+timeline:
+  created: "2018-04"
+  last_updated: "2023-11"
+  active_development: false
+  mainstream_period: "2019-2023"
+
+author:
+  original: Dreamacro
+  maintainers: [社区分叉版本]
+
+tech:
+  protocols: [Shadowsocks, VMess, Trojan, Snell, SOCKS5, HTTP]
+  encryption:
+    deprecated: []
+    current: [取决于使用的协议]
+    recommended: ""
+  transport: [TCP, UDP, WebSocket]
+  ports:
+    default: 7890
+    recommended: [7890, 7891]
+
+status:
+  availability: deprecated
+  china_usability: "N/A"
+  recommendation: "原版已停止维护，建议使用社区分叉版本如 Clash Meta"
+  last_assessment: "2024-12"
+
+ratings:
+  performance: 5
+  security: 4
+  stability: 4
+  stealth: "N/A"
+  ease_of_use: 5
+  documentation: 4
+  community: 5
+
+pros:
+  - 强大的规则引擎
+  - 支持多种协议
+  - 图形界面友好
+  - 自动选择节点
+  - 配置灵活
+  - 跨平台
+
+cons:
+  - 原版已停止维护
+  - 作者删库
+  - 仅作为客户端（不是服务端）
+  - Windows版本闭源争议
+
+use_cases:
+  recommended:
+    - 多协议统一管理
+    - 规则分流
+    - 节点负载均衡
+    - 日常翻墙客户端
+  not_recommended:
+    - 服务端部署
+    - 简单场景
+
+relationships:
+  predecessor: []
+  successor: [clash-meta, clash-verge]
+  alternatives: [v2rayN, Qv2ray, SagerNet]
+  compatible_with: [shadowsocks, v2ray, trojan, xray]
+
+links:
+  official: ""
+  github: "https://github.com/Dreamacro/clash"
+  documentation: "https://clash.wiki/"
+
+platforms:
+  server: []
+  client: [Windows, macOS, Linux, Android, iOS (闭源)]
+
+clients:
+  windows: [Clash for Windows]
+  macos: [ClashX, ClashX Pro]
+  linux: [Clash命令行]
+  android: [Clash for Android, Clash Meta for Android]
+  ios: [Stash (闭源付费)]
+
+benchmarks: ""
+
+tags:
+  - client
+  - rule-based
+  - multi-protocol
+  - graphical
+  - deprecated
+  - popular
+  - community-maintained

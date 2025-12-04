@@ -1,0 +1,105 @@
+# ShadowsocksR 元数据
+---
+id: shadowsocksr
+name: ShadowsocksR
+alias: [SSR, ss-R]
+version:
+  current: "3.2.2"
+  first: "1.0.0"
+
+category: proxy
+subcategory: socks5-based
+generation: 3
+
+timeline:
+  created: "2015-09"
+  last_updated: "2017-11"
+  active_development: false
+  mainstream_period: "2015-2018"
+
+author:
+  original: breakwa11
+  maintainers: [社区分叉版本]
+
+tech:
+  protocols: [SOCKS5]
+  encryption:
+    deprecated: [RC4-MD5]
+    current:
+      - AES-256-CFB
+      - AES-256-GCM
+      - ChaCha20-IETF-Poly1305
+    recommended: ChaCha20-IETF-Poly1305
+  transport: [TCP, UDP]
+  ports:
+    default: 8388
+    recommended: [443, 8080, 8388]
+
+status:
+  availability: obsolete
+  china_usability: none
+  recommendation: "已被淘汰，存在安全争议，强烈不推荐使用"
+  last_assessment: "2024-12"
+
+ratings:
+  performance: 4
+  security: 2
+  stability: 2
+  stealth: 2
+  ease_of_use: 4
+  documentation: 3
+  community: 2
+
+pros:
+  - 混淆功能比 SS 更强
+  - 可伪装 HTTP/TLS 流量
+  - 配置相对简单
+  - 曾经在一段时间内有效
+
+cons:
+  - 代码质量争议
+  - 作者停止维护
+  - 存在安全漏洞
+  - 已被 GFW 识别
+  - 社区分裂，维护混乱
+  - 不推荐使用
+
+use_cases:
+  recommended: []
+  not_recommended:
+    - 任何实际使用场景
+    - 新部署
+    - 生产环境
+
+relationships:
+  predecessor: [shadowsocks]
+  successor: []
+  alternatives: [xray, trojan, v2ray]
+  compatible_with: []
+
+links:
+  official: ""
+  github: "https://github.com/shadowsocksrr/shadowsocksr"
+  documentation: ""
+
+platforms:
+  server: [Linux, Windows]
+  client: [Windows, macOS, Linux, Android, iOS]
+
+clients:
+  windows: [ShadowsocksR-Windows]
+  macos: [ShadowsocksX-NG-R8]
+  linux: [shadowsocksr-libev]
+  android: [ShadowsocksR-Android]
+  ios: [已下架]
+
+benchmarks: ""
+
+tags:
+  - proxy
+  - socks5
+  - obsolete
+  - deprecated
+  - controversial
+  - historical
+  - security-issues

@@ -1,0 +1,108 @@
+# Hysteria 2 元数据
+---
+id: hysteria
+name: Hysteria 2
+alias: [Hysteria, Hy2]
+version:
+  current: "2.5.0"
+  first: "2.0.0"
+
+category: proxy
+subcategory: quic-based
+generation: 4
+
+timeline:
+  created: "2023-07"
+  last_updated: "2024-11"
+  active_development: true
+  mainstream_period: "2023-至今"
+
+author:
+  original: HyNetwork
+  maintainers: [HyNetwork团队]
+
+tech:
+  protocols: [Hysteria]
+  encryption:
+    deprecated: []
+    current: [TLS 1.3, ChaCha20-Poly1305]
+    recommended: TLS 1.3
+  transport: [QUIC, UDP]
+  ports:
+    default: 443
+    recommended: [443, 8443]
+
+status:
+  availability: active
+  china_usability: high
+  recommendation: "2024 年移动网络和弱网环境的最佳选择，性能优秀"
+  last_assessment: "2024-12"
+
+ratings:
+  performance: 5
+  security: 5
+  stability: 4
+  stealth: 4
+  ease_of_use: 4
+  documentation: 5
+  community: 4
+
+pros:
+  - 弱网环境性能极佳
+  - 专为丢包设计的拥塞控制算法
+  - 配置简单直观
+  - 支持多种认证方式
+  - 文档清晰完善
+  - 移动网络表现优秀
+
+cons:
+  - 基于 UDP，可能被 QoS 限速
+  - 相对较新，长期稳定性待验证
+  - 部分网络环境 UDP 被封锁
+  - 社区相对较小
+
+use_cases:
+  recommended:
+    - 移动网络（4G/5G）
+    - 高延迟、高丢包环境
+    - 流媒体观看
+    - 视频会议
+    - 游戏加速
+  not_recommended:
+    - UDP 被严格限制的网络
+    - 对稳定性要求极高的场景
+
+relationships:
+  predecessor: [hysteria-v1]
+  successor: []
+  alternatives: [xray, trojan, tuic]
+  compatible_with: [caddy]
+
+links:
+  official: "https://hysteria.network/"
+  github: "https://github.com/apernet/hysteria"
+  documentation: "https://v2.hysteria.network/"
+
+platforms:
+  server: [Linux, FreeBSD, macOS, Windows]
+  client: [Windows, macOS, Linux, Android, iOS, OpenWrt]
+
+clients:
+  windows: [Hysteria客户端, Clash Meta]
+  macos: [Hysteria客户端, Clash Verge]
+  linux: [Hysteria客户端, Clash Meta]
+  android: [Clash Meta for Android, NekoBox]
+  ios: [Shadowrocket, Stash]
+
+benchmarks: benchmarks/results.json
+
+tags:
+  - proxy
+  - quic
+  - udp
+  - mobile
+  - high-performance
+  - weak-network
+  - active
+  - recommended
+  - modern

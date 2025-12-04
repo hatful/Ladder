@@ -1,0 +1,111 @@
+# Tor 元数据
+---
+id: tor
+name: Tor
+alias: [The Onion Router, Tor Browser]
+version:
+  current: "13.0"
+  first: "0.0.2pre13"
+
+category: proxy
+subcategory: anonymity-network
+generation: 6
+
+timeline:
+  created: "2002-09"
+  last_updated: "2024-11"
+  active_development: true
+  mainstream_period: "2006-至今"
+
+author:
+  original: "Roger Dingledine, Nick Mathewson, Paul Syverson"
+  maintainers: [The Tor Project]
+
+tech:
+  protocols: [Tor]
+  encryption:
+    deprecated: []
+    current:
+      - AES-256
+      - ChaCha20-Poly1305
+      - Ed25519
+    recommended: ChaCha20-Poly1305
+  transport: [TCP]
+  ports:
+    default: 9001
+    recommended: [9001, 443]
+
+status:
+  availability: active
+  china_usability: low
+  recommendation: "极高匿名性，但在中国需要网桥才能使用，速度较慢"
+  last_assessment: "2024-12"
+
+ratings:
+  performance: 2
+  security: 5
+  stability: 4
+  stealth: 3
+  ease_of_use: 4
+  documentation: 5
+  community: 5
+
+pros:
+  - 极高的匿名性
+  - 去中心化网络
+  - 多层加密（洋葱路由）
+  - 开源且被广泛审计
+  - 访问暗网
+  - 非营利组织运营
+
+cons:
+  - 速度很慢
+  - 在中国需要网桥
+  - 入口节点易被封
+  - 不适合大流量应用
+  - 可能被标记为可疑流量
+
+use_cases:
+  recommended:
+    - 极高匿名性需求
+    - 访问暗网
+    - 新闻工作者
+    - 人权活动家
+    - 隐私保护
+  not_recommended:
+    - 日常翻墙（太慢）
+    - 流媒体观看
+    - 大文件下载
+
+relationships:
+  predecessor: []
+  successor: []
+  alternatives: [I2P, Freenet]
+  compatible_with: [obfs4, snowflake, meek]
+
+links:
+  official: "https://www.torproject.org/"
+  github: "https://github.com/torproject/tor"
+  documentation: "https://tb-manual.torproject.org/"
+
+platforms:
+  server: [Linux, FreeBSD, macOS, Windows]
+  client: [Windows, macOS, Linux, Android]
+
+clients:
+  windows: [Tor Browser]
+  macos: [Tor Browser]
+  linux: [Tor Browser, tor命令行]
+  android: [Tor Browser for Android]
+  ios: [Onion Browser]
+
+benchmarks: ""
+
+tags:
+  - anonymity
+  - darknet
+  - privacy
+  - decentralized
+  - slow
+  - onion-routing
+  - non-profit
