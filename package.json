@@ -1,0 +1,30 @@
+{
+  "name": "gfw-bestpractice-site",
+  "version": "1.0.0",
+  "description": "GFW 绕过工具知识库 - 全面的翻墙工具对比和技术指南",
+  "type": "module",
+  "scripts": {
+    "dev": "vitepress dev",
+    "build": "vitepress build",
+    "preview": "vitepress preview"
+  },
+  "keywords": [
+    "gfw",
+    "vpn",
+    "proxy",
+    "circumvention",
+    "xray",
+    "trojan",
+    "documentation"
+  ],
+  "author": "GFW BestPractice",
+  "license": "MIT",
+  "devDependencies": {
+    "vitepress": "^1.5.0",
+    "vue": "^3.5.13"
+  },
+  "dependencies": {
+    "echarts": "^5.5.1",
+    "vue-echarts": "^7.0.3"
+  }
+}
